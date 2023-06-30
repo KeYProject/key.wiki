@@ -19,13 +19,11 @@ New syntactical AST elements are required to capture the features of Java 1.5 to
 |Varargs              | | | 
 |Static Import        | | |
 |Annotations          | | Reflection is currently omitted in KeY | 
-|------------------- | --------------|------------------|
 | [Binary Literals](https://docs.oracle.com/javase/7/docs/technotes/guides/language/binary-literals.html) | | Depending on AST faithfulness |
 | [Underscores in Numeric Literals](https://docs.oracle.com/javase/7/docs/technotes/guides/language/underscores-literals.html) | Depending on AST faithfulness |
 | [Strings in switch Statements](https://docs.oracle.com/javase/7/docs/technotes/guides/language/strings-switch.html) | | The byte-code version is complicated of this feature. Translation to if-else-cascade?|
 | [The try-with-resources Statement](https://docs.oracle.com/javase/7/docs/technotes/guides/language/try-with-resources.html) | | Taclets or down-compilation possible. |
 | [Catching Multiple Exception Types and Rethrowing Exceptions with Improved Type Checking](https://docs.oracle.com/javase/7/docs/technotes/guides/language/catch-multiple.html) | | seems to be a use-case for taclets |
-|--------------------|--------------|--------------------|
 | Lambda Expressions |              | work of Carsten exits, down-compilation inner-classes |
 | Method references  |              |                    |
 | Default methods    |              | no work should be required                   |
