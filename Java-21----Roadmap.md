@@ -10,27 +10,25 @@ We have an own fork of [JavaParser](https://github.com/wadoon/key-javaparser) wi
 
 New syntactical AST elements are required to capture the features of Java 1.5 to 21. We need to decide which of the new features are represented by AST elements, and which are resolved by translation.
 
-
-|--------------------+--------------|
-| Generics | 
-| For/in loop |
-| Autoboxing/Unboxing |
-| Typesafe Enums
-|Varargs|
-|Static Import|
-|Annotations |
-|--------------------+--------------|
-| [Binary Literals](https://docs.oracle.com/javase/7/docs/technotes/guides/language/binary-literals.html) | |
-| [Underscores in Numeric Literals](https://docs.oracle.com/javase/7/docs/technotes/guides/language/underscores-literals.html) | |
-| [Strings in switch Statements](https://docs.oracle.com/javase/7/docs/technotes/guides/language/strings-switch.html) | |
-| [Type Inference for Generic Instance Creation](https://docs.oracle.com/javase/7/docs/technotes/guides/language/type-inference-generic-instance-creation.html) | |
-| [Improved Compiler Warnings and Errors When Using Non-Reifiable Formal Parameters with Varargs Methods](https://docs.oracle.com/javase/7/docs/technotes/guides/language/non-reifiable-varargs.html) | |
-| [The try-with-resources Statement](https://docs.oracle.com/javase/7/docs/technotes/guides/language/try-with-resources.html) | |
-| [Catching Multiple Exception Types and Rethrowing Exceptions with Improved Type Checking](https://docs.oracle.com/javase/7/docs/technotes/guides/language/catch-multiple.html) | |
-|--------------------+--------------|
-| Lambda Expressions ||
-| Method references  | |
-| Default methods     ||
+| Feature             | Solution     | Notes |
+| ------------------- | -------------| ----- | 
+| Generics            |              | Diploma of @mattulbrich | 
+| For/in loop         | AST node + Taclet     | Support exists. Coverage unclear | 
+| Autoboxing/Unboxing | Taclets required |  |
+| Typesafe Enums      | | Attempts exists with down-compiling, but no breakthroughs.|
+|Varargs              | | | 
+|Static Import        | | |
+|Annotations          | | Reflection is currently omitted in KeY | 
+|------------------- | --------------|------------------|
+| [Binary Literals](https://docs.oracle.com/javase/7/docs/technotes/guides/language/binary-literals.html) | | Depending on AST faithfulness |
+| [Underscores in Numeric Literals](https://docs.oracle.com/javase/7/docs/technotes/guides/language/underscores-literals.html) | Depending on AST faithfulness |
+| [Strings in switch Statements](https://docs.oracle.com/javase/7/docs/technotes/guides/language/strings-switch.html) | | The byte-code version is complicated of this feature. Translation to if-else-cascade?|
+| [The try-with-resources Statement](https://docs.oracle.com/javase/7/docs/technotes/guides/language/try-with-resources.html) | | Taclets or down-compilation possible. |
+| [Catching Multiple Exception Types and Rethrowing Exceptions with Improved Type Checking](https://docs.oracle.com/javase/7/docs/technotes/guides/language/catch-multiple.html) | | seems to be a use-case for taclets |
+|--------------------|--------------|--------------------|
+| Lambda Expressions |              |
+| Method references  |              | |
+| Default methods    |              | |
 | Repeating Annotations | |
 | Type Annotations | |
 | Improved type inference ||
