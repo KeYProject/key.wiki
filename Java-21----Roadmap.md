@@ -28,7 +28,7 @@ New syntactical AST elements are required to capture the features of Java 1.5 to
 | Method references  |              |                    |
 | Default methods    |              | no work should be required                   |
 | Repeating Annotations |           |                    |
-| Type Annotations   |              | There are JML annotation created by @davidcok |
+| Type Annotations   |              | There are JML annotations created by @davidcok for modifiers, e.g., `@Pure`, etc. |
 | Method parameter reflection | | reflection is not in KeY's scope |
 | Switch Expressions | AST node required | down-compilation is not possible easily |
 | Text Blocks        | AST node | only for pretty printing. Behaves nearly as String literal |
