@@ -6,7 +6,7 @@ We have an own fork of [JavaParser](https://github.com/wadoon/key-javaparser) wi
 
 *Deliverable*: KeY works the same with Recoder. No direct new support for Java 1.5+.
 
-## Phase Two: AST adaptions
+## Phase Two: AST and logics adaptions
 
 New syntactical AST elements are required to capture the features of Java 1.5 to 21. We need to decide which of the new features are represented by AST elements, and which are resolved by translation.
 
