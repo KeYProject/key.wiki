@@ -26,20 +26,19 @@ New syntactical AST elements are required to capture the features of Java 1.5 to
 | [The try-with-resources Statement](https://docs.oracle.com/javase/7/docs/technotes/guides/language/try-with-resources.html) | | Taclets or down-compilation possible. |
 | [Catching Multiple Exception Types and Rethrowing Exceptions with Improved Type Checking](https://docs.oracle.com/javase/7/docs/technotes/guides/language/catch-multiple.html) | | seems to be a use-case for taclets |
 |--------------------|--------------|--------------------|
-| Lambda Expressions |              |
-| Method references  |              | |
-| Default methods    |              | |
-| Repeating Annotations | |
-| Type Annotations | |
-| Improved type inference ||
-| Method parameter reflection ||
-| Switch Expressions||
-| Text Blocks || 
-| Records ||
-| Pattern Matching (`instanceof`) || 
-| Sealed Classes || 
-| Pattern Matching (`switch`) || 
-| Record Patterns ||
+| Lambda Expressions |              | work of Carsten exits, down-compilation inner-classes |
+| Method references  |              |                    |
+| Default methods    |              | no work should be required                   |
+| Repeating Annotations |           |                    |
+| Type Annotations   |              | There are JML annotation created by @davidcok |
+| Method parameter reflection | | reflection is not in KeY's scope |
+| Switch Expressions | AST node required | down-compilation is not possible easily |
+| Text Blocks        | AST node | only for pretty printing. Behaves nearly as String literal |
+| Records            |          | down-compilation possible, **Theory for final fields** important|
+| Pattern Matching (`instanceof`) | AST node and taclets   | |
+| Sealed Classes     |          | Adaption of KeYs resolution mechanism. Activate close-program flag for these classes |
+| Pattern Matching (`switch`)   |         |  down-compilation? |
+| Record Patterns    |          |         |  down-compilation? |
 
 
 
