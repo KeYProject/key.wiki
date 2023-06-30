@@ -15,7 +15,7 @@ New syntactical AST elements are required to capture the features of Java 1.5 to
 | Generics            |              | Diploma of @mattulbrich | 
 | For/in loop         | AST node + Taclet     | Support exists. Coverage unclear | 
 | Autoboxing/Unboxing | Taclets required |  |
-| Typesafe Enums      | | Attempts exists with down-compiling, but no breakthroughs.|
+| Typesafe Enums      | | Attempts exists with down-compiling, but no breakthroughs. (Theory see Mattias' thesis)|
 |Varargs              | | | 
 |Static Import        | | |
 |Annotations          | | Reflection is currently omitted in KeY | 
