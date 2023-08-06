@@ -1,9 +1,11 @@
 Data from gitlab for the changelog 
 
 ## Names 
+
 {'Alicia Appelhagen', 'Alexander Weigl', 'Julian Wiesler', 'Benjamin Takacs', 'Richard Bubel', 'Michael Kirsten', 'Christian Hein', 'Arne Keller', 'Mike Schwörer', 'Wolfram Pfeifer', 'Florian Lanzinger', 'Samuel Teuber', 'Mattias Ulbrich'}
 
 ## MRs
+
 1. 2021-12-23T23:37:02.801Z [Start of version 2.12.0](https://git.key-project.org/key/key/-/merge_requests/425) [] Alexander Weigl
 2. 2021-12-24T01:41:40.200Z [Set minimum required JDK version to 11.](https://git.key-project.org/key/key/-/merge_requests/380) ['MergeReady'] Alexander Weigl
 3. 2021-12-27T04:44:46.387Z [Update dependencies](https://git.key-project.org/key/key/-/merge_requests/467) [] Alexander Weigl
