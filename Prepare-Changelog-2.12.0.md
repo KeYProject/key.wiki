@@ -1,3 +1,63 @@
+## Changes
+
+### Breaking changes
+* [The minimum required JDK version is set to 11.](https://git.key-project.org/key/key/-/merge_requests/380) ['MergeReady'] Alexander Weigl
+
+### Features
+
+* [Bring INVISMT to KeY; Refactors SolverTypes](https://git.key-project.org/key/key/-/merge_requests/406) 
+* [Performance: Switching sequents](https://git.key-project.org/key/key/-/merge_requests/482) (GUI)
+* [Enables JavaDL data types in ghost and model fields](https://git.key-project.org/key/key/-/merge_requests/469) [] Alexander Weigl
+* [Change SwitchToIf to create a if-else cascade](https://git.key-project.org/key/key/-/merge_requests/444) [] Florian Lanzinger
+* [More proof script commands: hide and unhide.](https://git.key-project.org/key/key/-/merge_requests/486) [] Alexander Weigl
+
+### Bug Fixes
+
+* Various bug fixes: [#1664](https://git.key-project.org/key/key/-/merge_requests/474), 
+  [fix #1658](https://git.key-project.org/key/key/-/merge_requests/491)
+
+  
+### 🛠 Maintenance
+* [Update dependencies](https://git.key-project.org/key/key/-/merge_requests/467) 
+* Clean up source repo [!470](https://git.key-project.org/key/key/-/merge_requests/470) [!471](https://git.key-project.org/key/key/-/merge_requests/471), 
+* [Removal of the Eclipse Plugins](https://git.key-project.org/key/key/-/merge_requests/390) 
+* [Recoder became part of thsi repo (Version 0.84 incl. KeY extensions)](https://git.key-project.org/key/key/-/merge_requests/424)
+* [Clipboard: Replace nbsp from html document selection with normal spaces](https://git.key-project.org/key/key/-/merge_requests/480) 
+* [Insert JML assume and assert statements in the right order](https://git.key-project.org/key/key/-/merge_requests/476) 
+* [Make AbbrevMap::getTerm fulfill its contract and prevent a NPE](https://git.key-project.org/key/key/-/merge_requests/481)
+* [No dependencies as local jar files](https://git.key-project.org/key/key/-/merge_requests/484)
+* [Add documentation for TestTacletEquality and update oracle](https://git.key-project.org/key/key/-/merge_requests/473) [] Alexander Weigl
+* [Fix IllegalArgumentException being thrown from IssueDialog](https://git.key-project.org/key/key/-/merge_requests/485) [] Alexander Weigl
+
+
+[Fix two exceptions from #1652](https://git.key-project.org/key/key/-/merge_requests/495) [] Mattias Ulbrich
+[Resolve "Taclet leaves a broken tree after failing to apply"](https://git.key-project.org/key/key/-/merge_requests/492) ['GUI', '🐛 Bug'] Mattias Ulbrich
+[Logging](https://git.key-project.org/key/key/-/merge_requests/240) [] Alexander Weigl
+[[Hot Fix] Compilation error after merge of weigl/logging.](https://git.key-project.org/key/key/-/merge_requests/498) ['🐛 Bug'] Alexander Weigl
+[Externalization of Interaction Logging](https://git.key-project.org/key/key/-/merge_requests/500) ['🛠 Maintenance'] Alexander Weigl
+[Attempt to fix #1679](https://git.key-project.org/key/key/-/merge_requests/503) ['🐛 Bug'] Florian Lanzinger
+[Add Task runWithProfiler to execute key.ui with the  Java Flight Recoder](https://git.key-project.org/key/key/-/merge_requests/504) [] Alexander Weigl
+[Fix potential stack overflow in ExplorationStepsList](https://git.key-project.org/key/key/-/merge_requests/510) [] Florian Lanzinger
+[Fixing #1681 and #1682](https://git.key-project.org/key/key/-/merge_requests/507) ['JML Parser', 'Java Parser', 'MergeReady', '🐛 Bug'] Florian Lanzinger
+[Show message of the chained cause of the exception in IssueDialog](https://git.key-project.org/key/key/-/merge_requests/515) ['GUI', 'Review Request', '🐛 Bug'] Wolfram Pfeifer
+[fix error in logging formatting strings](https://git.key-project.org/key/key/-/merge_requests/520) [] Alexander Weigl
+[Fix #1678](https://git.key-project.org/key/key/-/merge_requests/521) [] Florian Lanzinger
+[fix the collection of JUnit tests on jenkins](https://git.key-project.org/key/key/-/merge_requests/519) [] Alexander Weigl
+[Fix #1685](https://git.key-project.org/key/key/-/merge_requests/512) [] Alexander Weigl
+[Adding floating point support](https://git.key-project.org/key/key/-/merge_requests/403) ['Feature', 'MergeReady'] Alexander Weigl
+[Resolve "Parsing exception: undeclared variable in an assignable declaration"](https://git.key-project.org/key/key/-/merge_requests/506) ['JML Parser', '🐛 Bug'] Mattias Ulbrich
+[Fix #1690](https://git.key-project.org/key/key/-/merge_requests/517) [] Mattias Ulbrich
+[Fixed rule "wellFormedStoreObjectEQ"](https://git.key-project.org/key/key/-/merge_requests/526) [] Richard Bubel
+[JUnit 5](https://git.key-project.org/key/key/-/merge_requests/489) ['MergeReady', 'Review Request', 'Test cases', '🛠 Maintenance'] Alexander Weigl
+[Try to fix heap/permissions/threads example #1689](https://git.key-project.org/key/key/-/merge_requests/527) [] Alexander Weigl
+[Repairing JML interpretation of equality on floats and doubles.](https://git.key-project.org/key/key/-/merge_requests/524) ['JML (Semantics)', 'Review Request', '🐛 Bug'] Alexander Weigl
+[Load some (old) proofs with wrong/missing instantiations of \assumes in taclet app](https://git.key-project.org/key/key/-/merge_requests/516) ['Calculus', 'Feature', 'P:NORMAL', 'Proof Loading/Saving', 'Review Request', '🛠 Maintenance'] Alexander Weigl
+
+
+* [Specialized version of RuleContext::getText in TextualJMLAssertStatement::getClauseText](https://git.key-project.org/key/key/-/merge_requests/479)
+
+----
+
 Data from gitlab for the changelog 
 
 ## Names 
@@ -6,50 +66,8 @@ Data from gitlab for the changelog
 
 ## MRs
 
-1. 2021-12-23T23:37:02.801Z [Start of version 2.12.0](https://git.key-project.org/key/key/-/merge_requests/425) [] Alexander Weigl
-2. 2021-12-24T01:41:40.200Z [Set minimum required JDK version to 11.](https://git.key-project.org/key/key/-/merge_requests/380) ['MergeReady'] Alexander Weigl
-3. 2021-12-27T04:44:46.387Z [Update dependencies](https://git.key-project.org/key/key/-/merge_requests/467) [] Alexander Weigl
-4. 2021-12-27T14:20:12.320Z [Remove `ServiceLoaderUtil`](https://git.key-project.org/key/key/-/merge_requests/470) [] Alexander Weigl
-5. 2021-12-27T14:20:33.086Z [Removal of the Eclipse Plugins](https://git.key-project.org/key/key/-/merge_requests/390) [] Alexander Weigl
-6. 2021-12-27T16:51:58.443Z [Remove last Eclipse files](https://git.key-project.org/key/key/-/merge_requests/471) [] Alexander Weigl
-7. 2022-01-05T19:54:45.148Z [Restore RECODER-0.84](https://git.key-project.org/key/key/-/merge_requests/424) ['MergeReady'] Alexander Weigl
-8. 2022-01-10T14:25:04.315Z [fixes #1664](https://git.key-project.org/key/key/-/merge_requests/474) ['MergeReady', '🐛 Bug'] Alexander Weigl
-9. 2022-01-12T10:54:28.959Z [Clipboard: Replace nbsp from html document selection with normal spaces](https://git.key-project.org/key/key/-/merge_requests/480) [] Alexander Weigl
-10. 2022-01-12T12:52:39.204Z [Specialized version of RuleContext::getText in TextualJMLAssertStatement::getClauseText](https://git.key-project.org/key/key/-/merge_requests/479) [] Benjamin Takacs
-11. 2022-01-12T14:38:57.452Z [insert jml assume and assert statements in the right order](https://git.key-project.org/key/key/-/merge_requests/476) [] Florian Lanzinger
-12. 2022-01-13T09:42:03.869Z [Make AbbrevMap::getTerm fulfill its contract and prevent a NPE](https://git.key-project.org/key/key/-/merge_requests/481) ['🐛 Bug'] Florian Lanzinger
-13. 2022-01-14T11:51:42.125Z [Enables JavaDL data types in ghost and model fields](https://git.key-project.org/key/key/-/merge_requests/469) [] Alexander Weigl
-14. 2022-01-14T13:01:45.279Z [Add documentation for TestTacletEquality and update oracle](https://git.key-project.org/key/key/-/merge_requests/473) [] Alexander Weigl
-15. 2022-01-15T12:05:15.628Z [Fix IllegalArgumentException being thrown from IssueDialog](https://git.key-project.org/key/key/-/merge_requests/485) [] Alexander Weigl
-16. 2022-01-17T08:51:23.647Z [More proof script commands: hide and unhide.](https://git.key-project.org/key/key/-/merge_requests/486) [] Alexander Weigl
-17. 2022-01-17T14:08:35.768Z [change SwitchToIf to create a if-else cascade](https://git.key-project.org/key/key/-/merge_requests/444) [] Florian Lanzinger
-18. 2022-01-19T00:41:56.820Z [deploy to maven via gitlab-ci](https://git.key-project.org/key/key/-/merge_requests/490) ['CI', 'Deployment', 'MergeReady', '🛠 Maintenance'] Alexander Weigl
-19. 2022-01-19T02:31:31.110Z [No dependencies as local jar files](https://git.key-project.org/key/key/-/merge_requests/484) ['House Keeping :)', 'Infrastructure'] Alexander Weigl
-20. 2022-01-19T12:54:19.316Z [fix #1658](https://git.key-project.org/key/key/-/merge_requests/491) ['JML Parser', '🐛 Bug'] Alexander Weigl
-21. 2022-01-19T22:04:09.269Z [Performance: Switching sequents](https://git.key-project.org/key/key/-/merge_requests/482) ['GUI'] Alexander Weigl
-22. 2022-01-20T22:44:08.148Z [Bring INVISMT to KeY; Refactors SolverTypes](https://git.key-project.org/key/key/-/merge_requests/406) ['MergeReady', 'Review Request'] Alexander Weigl
-23. 2022-01-21T05:29:58.011Z [Fix two exceptions from #1652](https://git.key-project.org/key/key/-/merge_requests/495) [] Mattias Ulbrich
-24. 2022-01-21T07:48:04.389Z [Resolve "Taclet leaves a broken tree after failing to apply"](https://git.key-project.org/key/key/-/merge_requests/492) ['GUI', '🐛 Bug'] Mattias Ulbrich
-25. 2022-01-21T16:35:29.323Z [Logging](https://git.key-project.org/key/key/-/merge_requests/240) [] Alexander Weigl
-26. 2022-01-22T03:00:28.663Z [[Hot Fix] Compilation error after merge of weigl/logging.](https://git.key-project.org/key/key/-/merge_requests/498) ['🐛 Bug'] Alexander Weigl
-27. 2022-01-23T14:03:47.408Z [Externalization of Interaction Logging](https://git.key-project.org/key/key/-/merge_requests/500) ['🛠 Maintenance'] Alexander Weigl
-28. 2022-01-27T18:47:51.363Z [Attempt to fix #1679](https://git.key-project.org/key/key/-/merge_requests/503) ['🐛 Bug'] Florian Lanzinger
-29. 2022-01-28T02:07:03.678Z [Add Task runWithProfiler to execute key.ui with the  Java Flight Recoder](https://git.key-project.org/key/key/-/merge_requests/504) [] Alexander Weigl
-30. 2022-01-31T17:08:45.326Z [Fix potential stack overflow in ExplorationStepsList](https://git.key-project.org/key/key/-/merge_requests/510) [] Florian Lanzinger
-31. 2022-02-01T20:18:38.843Z [Fixing #1681 and #1682](https://git.key-project.org/key/key/-/merge_requests/507) ['JML Parser', 'Java Parser', 'MergeReady', '🐛 Bug'] Florian Lanzinger
-32. 2022-02-04T22:05:59.034Z [Show message of the chained cause of the exception in IssueDialog](https://git.key-project.org/key/key/-/merge_requests/515) ['GUI', 'Review Request', '🐛 Bug'] Wolfram Pfeifer
-33. 2022-02-07T01:04:42.162Z [fix error in logging formatting strings](https://git.key-project.org/key/key/-/merge_requests/520) [] Alexander Weigl
-34. 2022-02-07T19:09:05.480Z [Fix #1678](https://git.key-project.org/key/key/-/merge_requests/521) [] Florian Lanzinger
-35. 2022-02-08T15:13:02.608Z [fix the collection of JUnit tests on jenkins](https://git.key-project.org/key/key/-/merge_requests/519) [] Alexander Weigl
-36. 2022-02-10T09:18:14.156Z [Fix #1685](https://git.key-project.org/key/key/-/merge_requests/512) [] Alexander Weigl
-37. 2022-02-10T13:59:32.582Z [Adding floating point support](https://git.key-project.org/key/key/-/merge_requests/403) ['Feature', 'MergeReady'] Alexander Weigl
-38. 2022-02-12T09:37:43.723Z [Resolve "Parsing exception: undeclared variable in an assignable declaration"](https://git.key-project.org/key/key/-/merge_requests/506) ['JML Parser', '🐛 Bug'] Mattias Ulbrich
-39. 2022-02-14T10:03:42.095Z [Fix #1690](https://git.key-project.org/key/key/-/merge_requests/517) [] Mattias Ulbrich
-40. 2022-02-14T13:47:33.897Z [Fixed rule "wellFormedStoreObjectEQ"](https://git.key-project.org/key/key/-/merge_requests/526) [] Richard Bubel
-41. 2022-02-15T17:31:52.179Z [JUnit 5](https://git.key-project.org/key/key/-/merge_requests/489) ['MergeReady', 'Review Request', 'Test cases', '🛠 Maintenance'] Alexander Weigl
-42. 2022-02-16T09:01:11.929Z [Try to fix heap/permissions/threads example #1689](https://git.key-project.org/key/key/-/merge_requests/527) [] Alexander Weigl
-43. 2022-02-16T11:54:59.088Z [Repairing JML interpretation of equality on floats and doubles.](https://git.key-project.org/key/key/-/merge_requests/524) ['JML (Semantics)', 'Review Request', '🐛 Bug'] Alexander Weigl
-44. 2022-02-18T19:51:20.931Z [Load some (old) proofs with wrong/missing instantiations of \assumes in taclet app](https://git.key-project.org/key/key/-/merge_requests/516) ['Calculus', 'Feature', 'P:NORMAL', 'Proof Loading/Saving', 'Review Request', '🛠 Maintenance'] Alexander Weigl
+
+
 45. 2022-02-19T06:55:24.715Z [Graetz new fix1598](https://git.key-project.org/key/key/-/merge_requests/513) [] Alexander Weigl
 46. 2022-02-21T14:54:23.908Z [implement JML asserts/assumes as standalone construct instead of transforming into blockcontracts](https://git.key-project.org/key/key/-/merge_requests/494) [] Florian Lanzinger
 47. 2022-02-28T19:41:57.290Z [ensure that the condition of a JML assert statement is always a formula (fixes #1698)](https://git.key-project.org/key/key/-/merge_requests/530) [] Florian Lanzinger
