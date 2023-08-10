@@ -18,6 +18,8 @@
 * [Change SwitchToIf to create a if-else cascade](https://git.key-project.org/key/key/-/merge_requests/444) [] Florian Lanzinger
 * [More proof script commands: hide and unhide.](https://git.key-project.org/key/key/-/merge_requests/486) [] Alexander Weigl
 * [Logging](https://git.key-project.org/key/key/-/merge_requests/240) 
+* [suggested automation for seqPerm](https://git.key-project.org/key/key/-/merge_requests/531) ['Feature', 'Prover Core'] Mattias Ulbrich
+
 
 ### 🐛 Bug Fixes
 
@@ -58,6 +60,7 @@
 * [Resolve "Taclet leaves a broken tree after failing to apply"](https://git.key-project.org/key/key/-/merge_requests/492)
 * [Fix potential stack overflow in ExplorationStepsList](https://git.key-project.org/key/key/-/merge_requests/510)
 * [Show message of the chained cause of the exception in IssueDialog](https://git.key-project.org/key/key/-/merge_requests/515) 
+47. 2022-02-28T19:41:57.290Z [ensure that the condition of a JML assert statement is always a formula (fixes #1698)](https://git.key-project.org/key/key/-/merge_requests/530) [] Florian Lanzinger
 
 
 
@@ -76,22 +79,26 @@
 * [Externalization of Interaction Logging](https://git.key-project.org/key/key/-/merge_requests/500) 
 * [JUnit 5](https://git.key-project.org/key/key/-/merge_requests/489) 
 * [Replay progress display](https://git.key-project.org/key/key/-/merge_requests/560) ['GUI'] Arne Keller
-* 101. 2022-12-13T12:30:20.302Z [Autopilot Performance: hasModality](https://git.key-project.org/key/key/-/merge_requests/508) ['MergeReady', 'Prover Core', '🛠 Maintenance'] Julian Wiesler
+* [Autopilot Performance: hasModality](https://git.key-project.org/key/key/-/merge_requests/508) ['MergeReady', 'Prover Core', '🛠 Maintenance'] Julian Wiesler
+* [Formatted rules](https://git.key-project.org/key/key/-/merge_requests/597) ['🛠 Maintenance'] Julian Wiesler
+* [remove pointless extension of CreatingASTVisitor by MergeRuleUtils.CollectLocationVariablesVisitor](https://git.key-project.org/key/key/-/merge_requests/529) 
+* [A collection for some (straight forward) of the SonarQube reliability bugs](https://git.key-project.org/key/key/-/merge_requests/618)
+* [Prepare build.gradle scripts for Gradle 8.0](https://git.key-project.org/key/key/-/merge_requests/620)
+* [Some code cleanup](https://git.key-project.org/key/key/-/merge_requests/619) [] Richard Bubel
+* [Improve naming in recently used files dropdown](https://git.key-project.org/key/key/-/merge_requests/622) ['Feature', 'GUI'] Julian Wiesler
+* [Improve smt solver checking on windows](https://git.key-project.org/key/key/-/merge_requests/609) ['🛠 Maintenance'] Julian Wiesler
+* [Update Checkstyle configuration to latest Checkstyle version](https://git.key-project.org/key/key/-/merge_requests/631) ['🛠 Maintenance'] Arne Keller
+* [Un-clutter the context menus in the proof tree view](https://git.key-project.org/key/key/-/merge_requests/611) ['GUI', 'MergeReady', '🛠 Maintenance'] Julian Wiesler
+* [Performance: pause tree updates while executing "Set All Goals Below to XX"](https://git.key-project.org/key/key/-/merge_requests/528) ['GUI', 'House Keeping :)'] Mattias Ulbrich
+* [Translating DL contracts to JML](https://git.key-project.org/key/key/-/merge_requests/375) ['MergeReady'] Alexander Weigl
 
-91. 2022-11-28T16:05:33.188Z [Formatted rules](https://git.key-project.org/key/key/-/merge_requests/597) ['🛠 Maintenance'] Julian Wiesler
 
 ### Internal
 * [Add Task runWithProfiler to execute key.ui with the  Java Flight Recoder](https://git.key-project.org/key/key/-/merge_requests/504) [] Alexander Weigl
-
-
 * [Resolve "Parsing exception: undeclared variable in an assignable declaration"](https://git.key-project.org/key/key/-/merge_requests/506) 
 * [Try to fix heap/permissions/threads example #1689](https://git.key-project.org/key/key/-/merge_requests/527) 
-
 * [Repairing JML interpretation of equality on floats and doubles.](https://git.key-project.org/key/key/-/merge_requests/524) 
-
-* [Load some (old) proofs with wrong/missing instantiations of \assumes in taclet app](https://git.key-project.org/key/key/-/merge_requests/516) ['Calculus', 'Feature', 'P:NORMAL', 'Proof Loading/Saving', 'Review Request', '🛠 Maintenance'] Alexander Weigl
-
-
+* [Load some (old) proofs with wrong/missing instantiations of \assumes in taclet app](https://git.key-project.org/key/key/-/merge_requests/516) 
 * [Specialized version of RuleContext::getText in TextualJMLAssertStatement::getClauseText](https://git.key-project.org/key/key/-/merge_requests/479)
 
 ----
@@ -100,65 +107,106 @@ Data from gitlab for the changelog
 
 ## Names 
 
-{'Alicia Appelhagen', 'Alexander Weigl', 'Julian Wiesler', 'Benjamin Takacs', 'Richard Bubel', 'Michael Kirsten', 'Christian Hein', 'Arne Keller', 'Mike Schwörer', 'Wolfram Pfeifer', 'Florian Lanzinger', 'Samuel Teuber', 'Mattias Ulbrich'}
+Alicia Appelhagen, Alexander Weigl, Julian Wiesler', Benjamin Takacs, Richard Bubel, Michael Kirsten, Christian Hein, Arne Keller, Mike Schwörer, 
+Wolfram Pfeifer, Florian Lanzinger, Samuel Teuber, Mattias Ulbrich
 
 ## MRs
 
+[Multiplication for rule costs](https://git.key-project.org/key/key/-/merge_requests/541) [] Alexander Weigl
+[More descriptive names for result variables](https://git.key-project.org/key/key/-/merge_requests/542) ['Feature', 'GUI', 'Review Request'] Wolfram Pfeifer
+[implement some features of the jml assert wishlist #1700](https://git.key-project.org/key/key/-/merge_requests/532) ['GUI'] Florian Lanzinger
+[Check formatting  with Spotless](https://git.key-project.org/key/key/-/merge_requests/497) [] Alexander Weigl
+[Replace the hardcoded SolverType classes by .props files](https://git.key-project.org/key/key/-/merge_requests/514) [] Alexander Weigl
+[avoid creating proof obligations in ProofManagementDialog](https://git.key-project.org/key/key/-/merge_requests/554) [] Benjamin Takacs
+[Restore Information FlowTests](https://git.key-project.org/key/key/-/merge_requests/553) [] Benjamin Takacs
+[jdiv and jmod support in SMT translation via definitions.](https://git.key-project.org/key/key/-/merge_requests/547) ['MergeReady'] Mattias Ulbrich
+[fix ghost statements](https://git.key-project.org/key/key/-/merge_requests/566) [] Alexander Weigl
+[Fast fix: Do not run pipeline defined by the Jenkinsfile on "Master" worker](https://git.key-project.org/key/key/-/merge_requests/575) ['CI', '🛠 Maintenance'] Alexander Weigl
+[Split `testRunAllProofs` into two tasks](https://git.key-project.org/key/key/-/merge_requests/559) ['CI', 'MergeReady', '🛠 Maintenance'] Alexander Weigl
+[Remove space from taclet proof save file name](https://git.key-project.org/key/key/-/merge_requests/568) [] Mattias Ulbrich
+[Fix exception when parsing unknown source name in BuildingException](https://git.key-project.org/key/key/-/merge_requests/570) [] Mattias Ulbrich
+[Focus first cell in the taclet instantiation dialog on open](https://git.key-project.org/key/key/-/merge_requests/572) [] Mattias Ulbrich
+[Close more dialogs on escape press](https://git.key-project.org/key/key/-/merge_requests/571) [] Mattias Ulbrich
+[ChoiceExpr: En-/Disabling taclets/goal templates using boolean expression](https://git.key-project.org/key/key/-/merge_requests/574) [] Alexander Weigl
+[Disable exploration tree updates when disabled](https://git.key-project.org/key/key/-/merge_requests/569) [] Florian Lanzinger
+[Temporarily disable reloading sort.proof.gz because of #1720](https://git.key-project.org/key/key/-/merge_requests/580) ['IgnoredTests'] Florian Lanzinger
+[Housekeeping: Logging](https://git.key-project.org/key/key/-/merge_requests/540) [] Alexander Weigl
+[Apply Spotless to code base: Source code reformatting (no license headers)](https://git.key-project.org/key/key/-/merge_requests/584) ['Review Request', '🛠 Maintenance'] Wolfram Pfeifer
+[Spotless: Don't join manually split lines](https://git.key-project.org/key/key/-/merge_requests/586) [] Wolfram Pfeifer
+[Disable proof_references + symbolic_execution](https://git.key-project.org/key/key/-/merge_requests/589) [] Alexander Weigl
+[Stop the message about java_profile.jfr](https://git.key-project.org/key/key/-/merge_requests/590) [] Wolfram Pfeifer
+[Suppress logback message before configuration](https://git.key-project.org/key/key/-/merge_requests/591) [] Alexander Weigl
+[Tooltip for the exloration status label](https://git.key-project.org/key/key/-/merge_requests/592) [] Alexander Weigl
+[New shell script to separate allowed_fail tests on Jenkins](https://git.key-project.org/key/key/-/merge_requests/593) ['CI', '🛠 Maintenance'] Alexander Weigl
+
+[Add gen folder to gitignore](https://git.key-project.org/key/key/-/merge_requests/598) [] Alexander Weigl
+[Fix widening casts and boxing of extension primitive types like bigint](https://git.key-project.org/key/key/-/merge_requests/583) [] Julian Wiesler
+[New rules from the sorting case study](https://git.key-project.org/key/key/-/merge_requests/567) ['Feature'] Julian Wiesler
+[Improved taclet error reporting](https://git.key-project.org/key/key/-/merge_requests/603) [] Richard Bubel
+ 
+
+[Gui: Update log button, use Desktop.open instead of edit, fix an exception and log format on windows](https://git.key-project.org/key/key/-/merge_requests/610) [] Julian Wiesler
+[Move subprojects to top level](https://git.key-project.org/key/key/-/merge_requests/605) ['CI', 'Review Request', '🛠 Maintenance'] Wolfram Pfeifer
+[Reducing the binary filesize by only including the necessary example files](https://git.key-project.org/key/key/-/merge_requests/626) ['Deployment'] Mattias Ulbrich
+[Redux additions](https://git.key-project.org/key/key/-/merge_requests/588) [] Julian Wiesler
+[Run the Javac compiler on loading](https://git.key-project.org/key/key/-/merge_requests/581) ['Reviewer Feedback'] Wolfram Pfeifer
+[Always load correct example on double click](https://git.key-project.org/key/key/-/merge_requests/632) ['GUI', 'MergeReady'] Arne Keller
+[Add a setting for UI look and feel](https://git.key-project.org/key/key/-/merge_requests/635) ['GUI', 'MergeReady'] Arne Keller
+[Files for Github Actions](https://git.key-project.org/key/key/-/merge_requests/634) ['CI', '🛠 Maintenance'] Alexander Weigl
+[TokenMgrErr in issue dialogs](https://git.key-project.org/key/key/-/merge_requests/633) ['GUI', 'MergeReady', 'Review Request'] Mattias Ulbrich
+[Add possibility to check for unsupported properties keys to SettingsConverter and clean up the class](https://git.key-project.org/key/key/-/merge_requests/638) ['Reviewer Feedback'] Alicia Appelhagen
 
 
-47. 2022-02-28T19:41:57.290Z [ensure that the condition of a JML assert statement is always a formula (fixes #1698)](https://git.key-project.org/key/key/-/merge_requests/530) [] Florian Lanzinger
-48. 2022-02-28T19:42:33.536Z [remove pointless extension of CreatingASTVisitor by MergeRuleUtils.CollectLocationVariablesVisitor](https://git.key-project.org/key/key/-/merge_requests/529) ['🛠 Maintenance'] Florian Lanzinger
-52. 2022-04-13T21:13:30.443Z [suggested automation for seqPerm](https://git.key-project.org/key/key/-/merge_requests/531) ['Feature', 'Prover Core'] Mattias Ulbrich
-53. 2022-04-13T21:20:03.822Z [Performance: pause tree updates while executing "Set All Goals Below to XX"](https://git.key-project.org/key/key/-/merge_requests/528) ['GUI', 'House Keeping :)'] Mattias Ulbrich
-54. 2022-04-17T10:09:34.995Z [Multiplication for rule costs](https://git.key-project.org/key/key/-/merge_requests/541) [] Alexander Weigl
-56. 2022-04-27T12:40:41.237Z [More descriptive names for result variables](https://git.key-project.org/key/key/-/merge_requests/542) ['Feature', 'GUI', 'Review Request'] Wolfram Pfeifer
-57. 2022-04-28T09:39:18.924Z [implement some features of the jml assert wishlist #1700](https://git.key-project.org/key/key/-/merge_requests/532) ['GUI'] Florian Lanzinger
-58. 2022-05-13T16:41:19.430Z [Check formatting  with Spotless](https://git.key-project.org/key/key/-/merge_requests/497) [] Alexander Weigl
-
-61. 2022-06-02T12:13:32.591Z [Replace the hardcoded SolverType classes by .props files](https://git.key-project.org/key/key/-/merge_requests/514) [] Alexander Weigl
-62. 2022-06-20T12:49:31.208Z [avoid creating proof obligations in ProofManagementDialog](https://git.key-project.org/key/key/-/merge_requests/554) [] Benjamin Takacs
-64. 2022-06-24T12:27:26.686Z [Restore Information FlowTests](https://git.key-project.org/key/key/-/merge_requests/553) [] Benjamin Takacs
-65. 2022-06-28T17:23:07.562Z [jdiv and jmod support in SMT translation via definitions.](https://git.key-project.org/key/key/-/merge_requests/547) ['MergeReady'] Mattias Ulbrich
-67. 2022-08-25T07:11:35.790Z [fix ghost statements](https://git.key-project.org/key/key/-/merge_requests/566) [] Alexander Weigl
-68. 2022-10-10T17:48:02.643Z [Fast fix: Do not run pipeline defined by the Jenkinsfile on "Master" worker](https://git.key-project.org/key/key/-/merge_requests/575) ['CI', '🛠 Maintenance'] Alexander Weigl
-69. 2022-10-12T12:47:11.938Z [Split `testRunAllProofs` into two tasks](https://git.key-project.org/key/key/-/merge_requests/559) ['CI', 'MergeReady', '🛠 Maintenance'] Alexander Weigl
-70. 2022-10-12T20:33:52.511Z [Remove space from taclet proof save file name](https://git.key-project.org/key/key/-/merge_requests/568) [] Mattias Ulbrich
-71. 2022-10-12T21:12:24.130Z [Fix exception when parsing unknown source name in BuildingException](https://git.key-project.org/key/key/-/merge_requests/570) [] Mattias Ulbrich
-72. 2022-10-12T21:14:35.050Z [Focus first cell in the taclet instantiation dialog on open](https://git.key-project.org/key/key/-/merge_requests/572) [] Mattias Ulbrich
-73. 2022-10-13T12:09:57.412Z [Close more dialogs on escape press](https://git.key-project.org/key/key/-/merge_requests/571) [] Mattias Ulbrich
-74. 2022-10-13T17:09:13.752Z [ChoiceExpr: En-/Disabling taclets/goal templates using boolean expression](https://git.key-project.org/key/key/-/merge_requests/574) [] Alexander Weigl
-75. 2022-10-14T11:41:27.704Z [Disable exploration tree updates when disabled](https://git.key-project.org/key/key/-/merge_requests/569) [] Florian Lanzinger
-76. 2022-10-14T19:45:21.653Z [Temporarily disable reloading sort.proof.gz because of #1720](https://git.key-project.org/key/key/-/merge_requests/580) ['IgnoredTests'] Florian Lanzinger
-80. 2022-10-15T19:54:53.120Z [Housekeeping: Logging](https://git.key-project.org/key/key/-/merge_requests/540) [] Alexander Weigl
-81. 2022-10-28T13:13:19.346Z [Apply Spotless to code base: Source code reformatting (no license headers)](https://git.key-project.org/key/key/-/merge_requests/584) ['Review Request', '🛠 Maintenance'] Wolfram Pfeifer
-82. 2022-11-04T17:20:27.942Z [Spotless: Don't join manually split lines](https://git.key-project.org/key/key/-/merge_requests/586) [] Wolfram Pfeifer
-83. 2022-11-11T13:51:05.697Z [Translating DL contracts to JML](https://git.key-project.org/key/key/-/merge_requests/375) ['MergeReady'] Alexander Weigl
-84. 2022-11-11T18:26:16.251Z [Disable proof_references + symbolic_execution](https://git.key-project.org/key/key/-/merge_requests/589) [] Alexander Weigl
-85. 2022-11-12T13:14:18.756Z [Stop the message about java_profile.jfr](https://git.key-project.org/key/key/-/merge_requests/590) [] Wolfram Pfeifer
-86. 2022-11-12T16:52:23.420Z [Suppress logback message before configuration](https://git.key-project.org/key/key/-/merge_requests/591) [] Alexander Weigl
-87. 2022-11-13T14:38:38.919Z [Tooltip for the exloration status label](https://git.key-project.org/key/key/-/merge_requests/592) [] Alexander Weigl
-88. 2022-11-13T17:54:35.951Z [New shell script to separate allowed_fail tests on Jenkins](https://git.key-project.org/key/key/-/merge_requests/593) ['CI', '🛠 Maintenance'] Alexander Weigl
-
-90. 2022-11-26T13:32:54.288Z [Add gen folder to gitignore](https://git.key-project.org/key/key/-/merge_requests/598) [] Alexander Weigl
-92. 2022-11-29T14:39:46.569Z [Fix widening casts and boxing of extension primitive types like bigint](https://git.key-project.org/key/key/-/merge_requests/583) [] Julian Wiesler
-93. 2022-11-29T21:47:56.125Z [New rules from the sorting case study](https://git.key-project.org/key/key/-/merge_requests/567) ['Feature'] Julian Wiesler
-98. 2022-12-04T14:03:19.136Z [Improved taclet error reporting](https://git.key-project.org/key/key/-/merge_requests/603) [] Richard Bubel
-100. 2022-12-09T23:02:53.080Z [Improve smt solver checking on windows](https://git.key-project.org/key/key/-/merge_requests/609) ['🛠 Maintenance'] Julian Wiesler
-102. 2022-12-21T21:22:47.264Z [A collection for some (straight forward) of the SonarQube reliability bugs](https://git.key-project.org/key/key/-/merge_requests/618)
-103. 2022-12-22T02:51:50.422Z [Prepare build.gradle scripts for Gradle 8.0](https://git.key-project.org/key/key/-/merge_requests/620)
-104. 2022-12-22T08:42:08.074Z [Some code cleanup](https://git.key-project.org/key/key/-/merge_requests/619) [] Richard Bubel
-107. 2023-01-04T17:28:54.854Z [Improve naming in recently used files dropdown](https://git.key-project.org/key/key/-/merge_requests/622) ['Feature', 'GUI'] Julian Wiesler
-108. 2023-01-05T12:59:54.906Z [Fix typo in comment](https://git.key-project.org/key/key/-/merge_requests/625) ['Documentation'] Christian Hein
-
-111. 2023-01-09T19:19:16.597Z [Gui: Update log button, use Desktop.open instead of edit, fix an exception and log format on windows](https://git.key-project.org/key/key/-/merge_requests/610) [] Julian Wiesler
-113. 2023-01-17T16:35:07.012Z [Move subprojects to top level](https://git.key-project.org/key/key/-/merge_requests/605) ['CI', 'Review Request', '🛠 Maintenance'] Wolfram Pfeifer
-114. 2023-01-20T10:06:21.809Z [Update Checkstyle configuration to latest Checkstyle version](https://git.key-project.org/key/key/-/merge_requests/631) ['🛠 Maintenance'] Arne Keller
-115. 2023-01-20T13:26:19.916Z [Reducing the binary filesize by only including the necessary example files](https://git.key-project.org/key/key/-/merge_requests/626) ['Deployment'] Mattias Ulbrich
-116. 2023-01-22T07:54:05.246Z [Redux additions](https://git.key-project.org/key/key/-/merge_requests/588) [] Julian Wiesler
-117. 2023-01-22T18:50:03.177Z [Run the Javac compiler on loading](https://git.key-project.org/key/key/-/merge_requests/581) ['Reviewer Feedback'] Wolfram Pfeifer
-119. 2023-01-28T14:54:01.596Z [Always load correct example on double click](https://git.key-project.org/key/key/-/merge_requests/632) ['GUI', 'MergeReady'] Arne Keller
-120. 2023-01-28T17:52:01.600Z [Add a setting for UI look and feel](https://git.key-project.org/key/key/-/merge_requests/635) ['GUI', 'MergeReady'] Arne Keller
-121. 2023-01-28T18:21:59.666Z [Files for Github Actions](https://git.key-project.org/key/key/-/merge_requests/634) ['CI', '🛠 Maintenance'] Alexander Weigl
-122. 2023-01-29T08:58:57.871Z [TokenMgrErr in issue dialogs](https://git.key-project.org/key/key/-/merge_requests/633) ['GUI', 'MergeReady', 'Review Request'] Mattias Ulbrich
-123. 2023-01-29T17:42:51.913Z [Un-clutter the context menus in the proof tree view](https://git.key-project.org/key/key/-/merge_requests/611) ['GUI', 'MergeReady', '🛠 Maintenance'] Julian Wiesler
-124. 2023-01-29T17:44:31.285Z [Add possibility to check for unsupported properties keys to SettingsConverter and clean up the class](https://git.key-project.org/key/key/-/merge_requests/638) ['Reviewer Feedback'] Alicia Appelhagen
+* Fix NPE when no look and feel is configured by @FliegendeWurst in https://github.com/KeYProject/key/pull/3005
+* Install SMT solvers for CI testing by @wadoon in https://github.com/KeYProject/key/pull/3001
+* Fix branch name in Checkstyle script by @FliegendeWurst in https://github.com/KeYProject/key/pull/3015
+* Update issue templates by @WolframPfeifer in https://github.com/KeYProject/key/pull/3004
+* Fix use of unsupported string templates by @ChristianHein in https://github.com/KeYProject/key/pull/3011
+* Update tests.yml by @wadoon in https://github.com/KeYProject/key/pull/3017
+* Spec math mode by @jwiesler in https://github.com/KeYProject/key/pull/3014
+* Fix construction of Javac issue dialog by @FliegendeWurst in https://github.com/KeYProject/key/pull/3008
+* Report location on error in constant evaluation by @FliegendeWurst in https://github.com/KeYProject/key/pull/3025
+* Draft: Fix javacc deprecation warning by @jwiesler in https://github.com/KeYProject/key/pull/3016
+* Small tweaks to proof script engine by @mattulbrich in https://github.com/KeYProject/key/pull/3020
+* Fix handling of multiline log messages by @FliegendeWurst in https://github.com/KeYProject/key/pull/3033
+* Proof tree view: Multiple small changes for readability by @jwiesler in https://github.com/KeYProject/key/pull/3012
+* New .git-blame-ignore-revs after history rewrite by @FliegendeWurst in https://github.com/KeYProject/key/pull/3036
+* Avoid tooltip NPE for incomplete proof nodes by @FliegendeWurst in https://github.com/KeYProject/key/pull/3037
+* Upload HTML test report by @wadoon in https://github.com/KeYProject/key/pull/3010
+* Activate Z3 if no other SMT solver is configured by @FliegendeWurst in https://github.com/KeYProject/key/pull/3048
+* Re-enable previously disabled tests by @FliegendeWurst in https://github.com/KeYProject/key/pull/3043
+* Create dependabot.yml by @wadoon in https://github.com/KeYProject/key/pull/3002
+* Selection history (back + forward button) by @FliegendeWurst in https://github.com/KeYProject/key/pull/3006
+* Artiweb comment workflow by @jwiesler in https://github.com/KeYProject/key/pull/3047
+* Report better error for missing model method by @FliegendeWurst in https://github.com/KeYProject/key/pull/3041
+* Miscellaneous cleanups (unused classes removed etc.) by @FliegendeWurst in https://github.com/KeYProject/key/pull/3044
+* Fix #3035 by @jwiesler in https://github.com/KeYProject/key/pull/3045
+* Add `merge_group` event to checks by @wadoon in https://github.com/KeYProject/key/pull/3060
+* Allow user to select any installed LaF by @FliegendeWurst in https://github.com/KeYProject/key/pull/3038
+* Register modifier when parsing JML spec by @FliegendeWurst in https://github.com/KeYProject/key/pull/3040
+* Formatter by @jwiesler in https://github.com/KeYProject/key/pull/3034
+* Read \profile and \settings once (fixes #1738) by @FliegendeWurst in https://github.com/KeYProject/key/pull/3007
+* Position information overhaul by @jwiesler in https://github.com/KeYProject/key/pull/3049
+* Enabling Java 17 for unit-tests by @wadoon in https://github.com/KeYProject/key/pull/3039
+* Fix ProofTreeView NPE by @jwiesler in https://github.com/KeYProject/key/pull/3070
+* Fix program element printing in proof saver by @FliegendeWurst in https://github.com/KeYProject/key/pull/3073
+* Generic undo button for user actions by @FliegendeWurst in https://github.com/KeYProject/key/pull/3009
+* Remove sonarqube from readme by @jwiesler in https://github.com/KeYProject/key/pull/3077
+* Proof slicing extension by @FliegendeWurst in https://github.com/KeYProject/key/pull/3026
+* Expand oss nodes by @jwiesler in https://github.com/KeYProject/key/pull/3061
+* Overflow checking by @jwiesler in https://github.com/KeYProject/key/pull/3027
+* Logging cleanup by @jwiesler in https://github.com/KeYProject/key/pull/3093
+* Fix some positions being offset by @jwiesler in https://github.com/KeYProject/key/pull/3084
+* set an import order for Java code by @wadoon in https://github.com/KeYProject/key/pull/3094
+* JUnit XML files for optional-tests by @wadoon in https://github.com/KeYProject/key/pull/3096
+* Update of the test oracles files of key.core.symbolic_execution by @wadoon in https://github.com/KeYProject/key/pull/3095
+* Better artiweb comment workflow by @jwiesler in https://github.com/KeYProject/key/pull/3097
+* Code cleanup by @jwiesler in https://github.com/KeYProject/key/pull/3064
+* Artiweb workflow fix by @jwiesler in https://github.com/KeYProject/key/pull/3098
+* Fix type of `Long.MIN_VALUE` and `Long.MAX_VALUE` by @ChristianHein in https://github.com/KeYProject/key/pull/3100
+* Artiweb workflow fix by @jwiesler in https://github.com/KeYProject/key/pull/3101
+* Artiweb workflows by @jwiesler in https://github.com/KeYProject/key/pull/3102
+* Artiweb by @jwiesler in https://github.com/KeYProject/key/pull/3103
+* Removal of the Proof Collection Parser by @wadoon in https://github.com/KeYProject/key/pull/3030
+* Fix comment author and nicer message by @jwiesler in https://github.com/KeYProject/key/pull/3104
+* Overhaul of the Configuration by @wadoon in https://github.com/KeYProject/key/pull/3031
