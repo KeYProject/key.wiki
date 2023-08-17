@@ -8,14 +8,9 @@
 
 * Spec math mode by @jwiesler in https://github.com/KeYProject/key/pull/3014
 
-* Github 
-  * * Better artiweb comment workflow by @jwiesler in https://github.com/KeYProject/key/pull/3097
-  * Artiweb workflow fix by @jwiesler in https://github.com/KeYProject/key/pull/3098
-  * Artiweb workflow fix by @jwiesler in https://github.com/KeYProject/key/pull/3101
-  * Artiweb workflows by @jwiesler in https://github.com/KeYProject/key/pull/3102
-  * Artiweb by @jwiesler in https://github.com/KeYProject/key/pull/3103
-  * Artiweb comment workflow by @jwiesler in https://github.com/KeYProject/key/pull/3047
-  * Create dependabot.yml by @wadoon in https://github.com/KeYProject/key/pull/3002
+* Migration to Github 
+  * Artiweb: #3097, #3098, #3101, #3102, #3103, #3047
+  * dependabot: #3002
 
 * Proof slicing extension by @FliegendeWurst in https://github.com/KeYProject/key/pull/3026
 
