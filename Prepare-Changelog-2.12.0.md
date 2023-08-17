@@ -6,6 +6,19 @@
 46. 2022-02-21T14:54:23.908Z [implement JML asserts/assumes as standalone construct instead of transforming into blockcontracts](https://git.key-project.org/key/key/-/merge_requests/494) [] Florian Lanzinger
 55. 2022-04-27T07:58:40.800Z [support \old() in jml asserts](https://git.key-project.org/key/key/-/merge_requests/533) ['Feature'] Florian Lanzinger
 
+* Spec math mode by @jwiesler in https://github.com/KeYProject/key/pull/3014
+
+* Github 
+  * * Better artiweb comment workflow by @jwiesler in https://github.com/KeYProject/key/pull/3097
+  * Artiweb workflow fix by @jwiesler in https://github.com/KeYProject/key/pull/3098
+  * Artiweb workflow fix by @jwiesler in https://github.com/KeYProject/key/pull/3101
+  * Artiweb workflows by @jwiesler in https://github.com/KeYProject/key/pull/3102
+  * Artiweb by @jwiesler in https://github.com/KeYProject/key/pull/3103
+  * Artiweb comment workflow by @jwiesler in https://github.com/KeYProject/key/pull/3047
+  * Create dependabot.yml by @wadoon in https://github.com/KeYProject/key/pull/3002
+
+* Proof slicing extension by @FliegendeWurst in https://github.com/KeYProject/key/pull/3026
+
 
 ### Breaking changes
 * [The minimum required JDK version is set to 11.](https://git.key-project.org/key/key/-/merge_requests/380) ['MergeReady'] Alexander Weigl
@@ -19,6 +32,7 @@
 * [More proof script commands: hide and unhide.](https://git.key-project.org/key/key/-/merge_requests/486) [] Alexander Weigl
 * [Logging](https://git.key-project.org/key/key/-/merge_requests/240) 
 * [suggested automation for seqPerm](https://git.key-project.org/key/key/-/merge_requests/531) ['Feature', 'Prover Core'] Mattias Ulbrich
+* Selection history (back + forward button) by @FliegendeWurst in https://github.com/KeYProject/key/pull/3006
 
 
 ### 🐛 Bug Fixes
@@ -61,13 +75,35 @@
 * [Fix potential stack overflow in ExplorationStepsList](https://git.key-project.org/key/key/-/merge_requests/510)
 * [Show message of the chained cause of the exception in IssueDialog](https://git.key-project.org/key/key/-/merge_requests/515) 
 47. 2022-02-28T19:41:57.290Z [ensure that the condition of a JML assert statement is always a formula (fixes #1698)](https://git.key-project.org/key/key/-/merge_requests/530) [] Florian Lanzinger
+[Fix widening casts and boxing of extension primitive types like bigint](https://git.key-project.org/key/key/-/merge_requests/583) [] Julian Wiesler
+fix
+* Fix NPE when no look and feel is configured by @FliegendeWurst in https://github.com/KeYProject/key/pull/3005
+* Fix branch name in Checkstyle script by @FliegendeWurst in https://github.com/KeYProject/key/pull/3015
+* Fix use of unsupported string templates by @ChristianHein in https://github.com/KeYProject/key/pull/3011
+* Fix construction of Javac issue dialog by @FliegendeWurst in https://github.com/KeYProject/key/pull/3008
+* Fix handling of multiline log messages by @FliegendeWurst in https://github.com/KeYProject/key/pull/3033
+* Draft: Fix javacc deprecation warning by @jwiesler in https://github.com/KeYProject/key/pull/3016
+* Fix #3035 by @jwiesler in https://github.com/KeYProject/key/pull/3045
+* Fix ProofTreeView NPE by @jwiesler in https://github.com/KeYProject/key/pull/3070
+* Fix program element printing in proof saver by @FliegendeWurst in https://github.com/KeYProject/key/pull/3073
+* Fix some positions being offset by @jwiesler in https://github.com/KeYProject/key/pull/3084
+* Fix type of `Long.MIN_VALUE` and `Long.MAX_VALUE` by @ChristianHein in https://github.com/KeYProject/key/pull/3100
+* Position information overhaul by @jwiesler in https://github.com/KeYProject/key/pull/3049
 
 
 
   
 ### 🛠 Maintenance
+* Activate Z3 if no other SMT solver is configured by @FliegendeWurst in https://github.com/KeYProject/key/pull/3048
+* JUnit XML files for optional-tests by @wadoon in https://github.com/KeYProject/key/pull/3096
+* Removal of the Proof Collection Parser by @wadoon in https://github.com/KeYProject/key/pull/3030
+* Overhaul of the Configuration by @wadoon in https://github.com/KeYProject/key/pull/3031
+
 * [Update dependencies](https://git.key-project.org/key/key/-/merge_requests/467) 
-* Clean up source repo [!470](https://git.key-project.org/key/key/-/merge_requests/470) [!471](https://git.key-project.org/key/key/-/merge_requests/471), 
+* Clean up source repo [!470](https://git.key-project.org/key/key/-/merge_requests/470)
+  [!471](https://git.key-project.org/key/key/-/merge_requests/471), 
+  [#3064](https://github.com/KeYProject/key/pull/3064)
+
 * [Removal of the Eclipse Plugins](https://git.key-project.org/key/key/-/merge_requests/390) 
 * [Recoder became part of thsi repo (Version 0.84 incl. KeY extensions)](https://git.key-project.org/key/key/-/merge_requests/424)
 * [Clipboard: Replace nbsp from html document selection with normal spaces](https://git.key-project.org/key/key/-/merge_requests/480) 
@@ -84,14 +120,16 @@
 * [remove pointless extension of CreatingASTVisitor by MergeRuleUtils.CollectLocationVariablesVisitor](https://git.key-project.org/key/key/-/merge_requests/529) 
 * [A collection for some (straight forward) of the SonarQube reliability bugs](https://git.key-project.org/key/key/-/merge_requests/618)
 * [Prepare build.gradle scripts for Gradle 8.0](https://git.key-project.org/key/key/-/merge_requests/620)
-* [Some code cleanup](https://git.key-project.org/key/key/-/merge_requests/619) [] Richard Bubel
-* [Improve naming in recently used files dropdown](https://git.key-project.org/key/key/-/merge_requests/622) ['Feature', 'GUI'] Julian Wiesler
-* [Improve smt solver checking on windows](https://git.key-project.org/key/key/-/merge_requests/609) ['🛠 Maintenance'] Julian Wiesler
-* [Update Checkstyle configuration to latest Checkstyle version](https://git.key-project.org/key/key/-/merge_requests/631) ['🛠 Maintenance'] Arne Keller
+* [Some code cleanup](https://git.key-project.org/key/key/-/merge_requests/619) 
+* [Improve naming in recently used files dropdown](https://git.key-project.org/key/key/-/merge_requests/622)
+* [Improve smt solver checking on windows](https://git.key-project.org/key/key/-/merge_requests/609)
+* [Update Checkstyle configuration to latest Checkstyle version](https://git.key-project.org/key/key/-/merge_requests/631) 
 * [Un-clutter the context menus in the proof tree view](https://git.key-project.org/key/key/-/merge_requests/611) ['GUI', 'MergeReady', '🛠 Maintenance'] Julian Wiesler
 * [Performance: pause tree updates while executing "Set All Goals Below to XX"](https://git.key-project.org/key/key/-/merge_requests/528) ['GUI', 'House Keeping :)'] Mattias Ulbrich
 * [Translating DL contracts to JML](https://git.key-project.org/key/key/-/merge_requests/375) ['MergeReady'] Alexander Weigl
 
+* Add `merge_group` event to checks by @wadoon in https://github.com/KeYProject/key/pull/3060
+* Read `\profile` and `\settings` once (fixes #1738) by @FliegendeWurst in https://github.com/KeYProject/key/pull/3007
 
 ### Internal
 * [Add Task runWithProfiler to execute key.ui with the  Java Flight Recoder](https://git.key-project.org/key/key/-/merge_requests/504) [] Alexander Weigl
@@ -120,11 +158,8 @@ Wolfram Pfeifer, Florian Lanzinger, Samuel Teuber, Mattias Ulbrich
 [avoid creating proof obligations in ProofManagementDialog](https://git.key-project.org/key/key/-/merge_requests/554) [] Benjamin Takacs
 [Restore Information FlowTests](https://git.key-project.org/key/key/-/merge_requests/553) [] Benjamin Takacs
 [jdiv and jmod support in SMT translation via definitions.](https://git.key-project.org/key/key/-/merge_requests/547) ['MergeReady'] Mattias Ulbrich
-[fix ghost statements](https://git.key-project.org/key/key/-/merge_requests/566) [] Alexander Weigl
-[Fast fix: Do not run pipeline defined by the Jenkinsfile on "Master" worker](https://git.key-project.org/key/key/-/merge_requests/575) ['CI', '🛠 Maintenance'] Alexander Weigl
 [Split `testRunAllProofs` into two tasks](https://git.key-project.org/key/key/-/merge_requests/559) ['CI', 'MergeReady', '🛠 Maintenance'] Alexander Weigl
 [Remove space from taclet proof save file name](https://git.key-project.org/key/key/-/merge_requests/568) [] Mattias Ulbrich
-[Fix exception when parsing unknown source name in BuildingException](https://git.key-project.org/key/key/-/merge_requests/570) [] Mattias Ulbrich
 [Focus first cell in the taclet instantiation dialog on open](https://git.key-project.org/key/key/-/merge_requests/572) [] Mattias Ulbrich
 [Close more dialogs on escape press](https://git.key-project.org/key/key/-/merge_requests/571) [] Mattias Ulbrich
 [ChoiceExpr: En-/Disabling taclets/goal templates using boolean expression](https://git.key-project.org/key/key/-/merge_requests/574) [] Alexander Weigl
@@ -140,12 +175,10 @@ Wolfram Pfeifer, Florian Lanzinger, Samuel Teuber, Mattias Ulbrich
 [New shell script to separate allowed_fail tests on Jenkins](https://git.key-project.org/key/key/-/merge_requests/593) ['CI', '🛠 Maintenance'] Alexander Weigl
 
 [Add gen folder to gitignore](https://git.key-project.org/key/key/-/merge_requests/598) [] Alexander Weigl
-[Fix widening casts and boxing of extension primitive types like bigint](https://git.key-project.org/key/key/-/merge_requests/583) [] Julian Wiesler
 [New rules from the sorting case study](https://git.key-project.org/key/key/-/merge_requests/567) ['Feature'] Julian Wiesler
 [Improved taclet error reporting](https://git.key-project.org/key/key/-/merge_requests/603) [] Richard Bubel
  
 
-[Gui: Update log button, use Desktop.open instead of edit, fix an exception and log format on windows](https://git.key-project.org/key/key/-/merge_requests/610) [] Julian Wiesler
 [Move subprojects to top level](https://git.key-project.org/key/key/-/merge_requests/605) ['CI', 'Review Request', '🛠 Maintenance'] Wolfram Pfeifer
 [Reducing the binary filesize by only including the necessary example files](https://git.key-project.org/key/key/-/merge_requests/626) ['Deployment'] Mattias Ulbrich
 [Redux additions](https://git.key-project.org/key/key/-/merge_requests/588) [] Julian Wiesler
@@ -156,134 +189,35 @@ Wolfram Pfeifer, Florian Lanzinger, Samuel Teuber, Mattias Ulbrich
 [TokenMgrErr in issue dialogs](https://git.key-project.org/key/key/-/merge_requests/633) ['GUI', 'MergeReady', 'Review Request'] Mattias Ulbrich
 [Add possibility to check for unsupported properties keys to SettingsConverter and clean up the class](https://git.key-project.org/key/key/-/merge_requests/638) ['Reviewer Feedback'] Alicia Appelhagen
 
-## Changes (from GitHub nightly build)
+[fix ghost statements](https://git.key-project.org/key/key/-/merge_requests/566) [] Alexander Weigl
+[Fast fix: Do not run pipeline defined by the Jenkinsfile on "Master" worker](https://git.key-project.org/key/key/-/merge_requests/575) ['CI', '🛠 Maintenance'] Alexander Weigl
+[Fix exception when parsing unknown source name in BuildingException](https://git.key-project.org/key/key/-/merge_requests/570) [] Mattias Ulbrich
+[Gui: Update log button, use Desktop.open instead of edit, fix an exception and log format on windows](https://git.key-project.org/key/key/-/merge_requests/610) [] Julian Wiesler
 
-* Fix NPE when no look and feel is configured by @FliegendeWurst in https://github.com/KeYProject/key/pull/3005
-* Install SMT solvers for CI testing by @wadoon in https://github.com/KeYProject/key/pull/3001
-* Fix branch name in Checkstyle script by @FliegendeWurst in https://github.com/KeYProject/key/pull/3015
-* Update issue templates by @WolframPfeifer in https://github.com/KeYProject/key/pull/3004
-* Fix use of unsupported string templates by @ChristianHein in https://github.com/KeYProject/key/pull/3011
-* Update tests.yml by @wadoon in https://github.com/KeYProject/key/pull/3017
-* Spec math mode by @jwiesler in https://github.com/KeYProject/key/pull/3014
-* Fix construction of Javac issue dialog by @FliegendeWurst in https://github.com/KeYProject/key/pull/3008
+
+
 * Report location on error in constant evaluation by @FliegendeWurst in https://github.com/KeYProject/key/pull/3025
-* Draft: Fix javacc deprecation warning by @jwiesler in https://github.com/KeYProject/key/pull/3016
+* Report better error for missing model method by @FliegendeWurst in https://github.com/KeYProject/key/pull/3041
+
 * Small tweaks to proof script engine by @mattulbrich in https://github.com/KeYProject/key/pull/3020
-* Fix handling of multiline log messages by @FliegendeWurst in https://github.com/KeYProject/key/pull/3033
 * Proof tree view: Multiple small changes for readability by @jwiesler in https://github.com/KeYProject/key/pull/3012
 * New .git-blame-ignore-revs after history rewrite by @FliegendeWurst in https://github.com/KeYProject/key/pull/3036
 * Avoid tooltip NPE for incomplete proof nodes by @FliegendeWurst in https://github.com/KeYProject/key/pull/3037
 * Upload HTML test report by @wadoon in https://github.com/KeYProject/key/pull/3010
-* Activate Z3 if no other SMT solver is configured by @FliegendeWurst in https://github.com/KeYProject/key/pull/3048
 * Re-enable previously disabled tests by @FliegendeWurst in https://github.com/KeYProject/key/pull/3043
-* Create dependabot.yml by @wadoon in https://github.com/KeYProject/key/pull/3002
-* Selection history (back + forward button) by @FliegendeWurst in https://github.com/KeYProject/key/pull/3006
-* Artiweb comment workflow by @jwiesler in https://github.com/KeYProject/key/pull/3047
-* Report better error for missing model method by @FliegendeWurst in https://github.com/KeYProject/key/pull/3041
 * Miscellaneous cleanups (unused classes removed etc.) by @FliegendeWurst in https://github.com/KeYProject/key/pull/3044
-* Fix #3035 by @jwiesler in https://github.com/KeYProject/key/pull/3045
-* Add `merge_group` event to checks by @wadoon in https://github.com/KeYProject/key/pull/3060
+
 * Allow user to select any installed LaF by @FliegendeWurst in https://github.com/KeYProject/key/pull/3038
 * Register modifier when parsing JML spec by @FliegendeWurst in https://github.com/KeYProject/key/pull/3040
+
 * Formatter by @jwiesler in https://github.com/KeYProject/key/pull/3034
-* Read \profile and \settings once (fixes #1738) by @FliegendeWurst in https://github.com/KeYProject/key/pull/3007
-* Position information overhaul by @jwiesler in https://github.com/KeYProject/key/pull/3049
-* Enabling Java 17 for unit-tests by @wadoon in https://github.com/KeYProject/key/pull/3039
-* Fix ProofTreeView NPE by @jwiesler in https://github.com/KeYProject/key/pull/3070
-* Fix program element printing in proof saver by @FliegendeWurst in https://github.com/KeYProject/key/pull/3073
+
 * Generic undo button for user actions by @FliegendeWurst in https://github.com/KeYProject/key/pull/3009
 * Remove sonarqube from readme by @jwiesler in https://github.com/KeYProject/key/pull/3077
-* Proof slicing extension by @FliegendeWurst in https://github.com/KeYProject/key/pull/3026
 * Expand oss nodes by @jwiesler in https://github.com/KeYProject/key/pull/3061
 * Overflow checking by @jwiesler in https://github.com/KeYProject/key/pull/3027
 * Logging cleanup by @jwiesler in https://github.com/KeYProject/key/pull/3093
-* Fix some positions being offset by @jwiesler in https://github.com/KeYProject/key/pull/3084
 * set an import order for Java code by @wadoon in https://github.com/KeYProject/key/pull/3094
-* JUnit XML files for optional-tests by @wadoon in https://github.com/KeYProject/key/pull/3096
+
 * Update of the test oracles files of key.core.symbolic_execution by @wadoon in https://github.com/KeYProject/key/pull/3095
-* Better artiweb comment workflow by @jwiesler in https://github.com/KeYProject/key/pull/3097
-* Code cleanup by @jwiesler in https://github.com/KeYProject/key/pull/3064
-* Artiweb workflow fix by @jwiesler in https://github.com/KeYProject/key/pull/3098
-* Fix type of `Long.MIN_VALUE` and `Long.MAX_VALUE` by @ChristianHein in https://github.com/KeYProject/key/pull/3100
-* Artiweb workflow fix by @jwiesler in https://github.com/KeYProject/key/pull/3101
-* Artiweb workflows by @jwiesler in https://github.com/KeYProject/key/pull/3102
-* Artiweb by @jwiesler in https://github.com/KeYProject/key/pull/3103
-* Removal of the Proof Collection Parser by @wadoon in https://github.com/KeYProject/key/pull/3030
-* Fix comment author and nicer message by @jwiesler in https://github.com/KeYProject/key/pull/3104
-* Overhaul of the Configuration by @wadoon in https://github.com/KeYProject/key/pull/3031
 
-## What's Changed
-* Fix NPE when no look and feel is configured by @FliegendeWurst in https://github.com/KeYProject/key/pull/3005
-* Install SMT solvers for CI testing by @wadoon in https://github.com/KeYProject/key/pull/3001
-* Fix branch name in Checkstyle script by @FliegendeWurst in https://github.com/KeYProject/key/pull/3015
-* Update issue templates by @WolframPfeifer in https://github.com/KeYProject/key/pull/3004
-* Fix use of unsupported string templates by @ChristianHein in https://github.com/KeYProject/key/pull/3011
-* Update tests.yml by @wadoon in https://github.com/KeYProject/key/pull/3017
-* Spec math mode by @jwiesler in https://github.com/KeYProject/key/pull/3014
-* Fix construction of Javac issue dialog by @FliegendeWurst in https://github.com/KeYProject/key/pull/3008
-* Report location on error in constant evaluation by @FliegendeWurst in https://github.com/KeYProject/key/pull/3025
-* Draft: Fix javacc deprecation warning by @jwiesler in https://github.com/KeYProject/key/pull/3016
-* Small tweaks to proof script engine by @mattulbrich in https://github.com/KeYProject/key/pull/3020
-* Fix handling of multiline log messages by @FliegendeWurst in https://github.com/KeYProject/key/pull/3033
-* Proof tree view: Multiple small changes for readability by @jwiesler in https://github.com/KeYProject/key/pull/3012
-* New .git-blame-ignore-revs after history rewrite by @FliegendeWurst in https://github.com/KeYProject/key/pull/3036
-* Avoid tooltip NPE for incomplete proof nodes by @FliegendeWurst in https://github.com/KeYProject/key/pull/3037
-* Upload HTML test report by @wadoon in https://github.com/KeYProject/key/pull/3010
-* Activate Z3 if no other SMT solver is configured by @FliegendeWurst in https://github.com/KeYProject/key/pull/3048
-* Re-enable previously disabled tests by @FliegendeWurst in https://github.com/KeYProject/key/pull/3043
-* Create dependabot.yml by @wadoon in https://github.com/KeYProject/key/pull/3002
-* Bump org.junit.jupiter:junit-jupiter-params from 5.8.2 to 5.9.2 by @dependabot in https://github.com/KeYProject/key/pull/3051
-* Bump org.junit.jupiter:junit-jupiter-engine from 5.8.2 to 5.9.2 by @dependabot in https://github.com/KeYProject/key/pull/3050
-* Selection history (back + forward button) by @FliegendeWurst in https://github.com/KeYProject/key/pull/3006
-* Artiweb comment workflow by @jwiesler in https://github.com/KeYProject/key/pull/3047
-* Report better error for missing model method by @FliegendeWurst in https://github.com/KeYProject/key/pull/3041
-* Miscellaneous cleanups (unused classes removed etc.) by @FliegendeWurst in https://github.com/KeYProject/key/pull/3044
-* Fix #3035 by @jwiesler in https://github.com/KeYProject/key/pull/3045
-* Add `merge_group` event to checks by @wadoon in https://github.com/KeYProject/key/pull/3060
-* Bump org.slf4j:slf4j-api from 1.7.32 to 2.0.6 by @dependabot in https://github.com/KeYProject/key/pull/3052
-* Bump com.diffplug.spotless from 6.11.0 to 6.16.0 by @dependabot in https://github.com/KeYProject/key/pull/3056
-* Bump org.antlr:antlr-runtime from 3.5.2 to 3.5.3 by @dependabot in https://github.com/KeYProject/key/pull/3053
-* Bump org.sonarqube from 3.3 to 4.0.0.2929 by @dependabot in https://github.com/KeYProject/key/pull/3054
-* Allow user to select any installed LaF by @FliegendeWurst in https://github.com/KeYProject/key/pull/3038
-* Register modifier when parsing JML spec by @FliegendeWurst in https://github.com/KeYProject/key/pull/3040
-* Bump ch.qos.logback:logback-classic from 1.2.10 to 1.4.5 by @dependabot in https://github.com/KeYProject/key/pull/3055
-* Formatter by @jwiesler in https://github.com/KeYProject/key/pull/3034
-* Read \profile and \settings once (fixes #1738) by @FliegendeWurst in https://github.com/KeYProject/key/pull/3007
-* Position information overhaul by @jwiesler in https://github.com/KeYProject/key/pull/3049
-* Bump org.junit.vintage:junit-vintage-engine from 5.8.2 to 5.9.2 by @dependabot in https://github.com/KeYProject/key/pull/3069
-* Bump org.antlr:antlr4 from 4.9.3 to 4.12.0 by @dependabot in https://github.com/KeYProject/key/pull/3067
-* Bump org.antlr:antlr from 3.5.2 to 3.5.3 by @dependabot in https://github.com/KeYProject/key/pull/3065
-* Enabling Java 17 for unit-tests by @wadoon in https://github.com/KeYProject/key/pull/3039
-* Fix ProofTreeView NPE by @jwiesler in https://github.com/KeYProject/key/pull/3070
-* Fix program element printing in proof saver by @FliegendeWurst in https://github.com/KeYProject/key/pull/3073
-* Generic undo button for user actions by @FliegendeWurst in https://github.com/KeYProject/key/pull/3009
-* Remove sonarqube from readme by @jwiesler in https://github.com/KeYProject/key/pull/3077
-* Proof slicing extension by @FliegendeWurst in https://github.com/KeYProject/key/pull/3026
-* Expand oss nodes by @jwiesler in https://github.com/KeYProject/key/pull/3061
-* Bump org.junit.jupiter:junit-jupiter-api from 5.8.2 to 5.9.2 by @dependabot in https://github.com/KeYProject/key/pull/3082
-* Bump ch.qos.logback:logback-classic from 1.4.5 to 1.4.6 by @dependabot in https://github.com/KeYProject/key/pull/3079
-* Bump org.ow2.asm:asm from 4.1 to 9.4 by @dependabot in https://github.com/KeYProject/key/pull/3080
-* Overflow checking by @jwiesler in https://github.com/KeYProject/key/pull/3027
-* Bump org.ow2.asm:asm from 9.4 to 9.5 by @dependabot in https://github.com/KeYProject/key/pull/3089
-* Bump org.slf4j:slf4j-api from 2.0.6 to 2.0.7 by @dependabot in https://github.com/KeYProject/key/pull/3088
-* Logging cleanup by @jwiesler in https://github.com/KeYProject/key/pull/3093
-* Fix some positions being offset by @jwiesler in https://github.com/KeYProject/key/pull/3084
-* Bump com.github.johnrengelman.shadow from 7.1.0 to 8.1.1 by @dependabot in https://github.com/KeYProject/key/pull/3090
-* set an import order for Java code by @wadoon in https://github.com/KeYProject/key/pull/3094
-* JUnit XML files for optional-tests by @wadoon in https://github.com/KeYProject/key/pull/3096
-* Update of the test oracles files of key.core.symbolic_execution by @wadoon in https://github.com/KeYProject/key/pull/3095
-* Better artiweb comment workflow by @jwiesler in https://github.com/KeYProject/key/pull/3097
-* Code cleanup by @jwiesler in https://github.com/KeYProject/key/pull/3064
-* Artiweb workflow fix by @jwiesler in https://github.com/KeYProject/key/pull/3098
-* Fix type of `Long.MIN_VALUE` and `Long.MAX_VALUE` by @ChristianHein in https://github.com/KeYProject/key/pull/3100
-* Artiweb workflow fix by @jwiesler in https://github.com/KeYProject/key/pull/3101
-* Artiweb workflows by @jwiesler in https://github.com/KeYProject/key/pull/3102
-* Artiweb by @jwiesler in https://github.com/KeYProject/key/pull/3103
-* Removal of the Proof Collection Parser by @wadoon in https://github.com/KeYProject/key/pull/3030
-* Fix comment author and nicer message by @jwiesler in https://github.com/KeYProject/key/pull/3104
-* Overhaul of the Configuration by @wadoon in https://github.com/KeYProject/key/pull/3031
-
-## New Contributors
-* @ChristianHein made their first contribution in https://github.com/KeYProject/key/pull/3011
-
-**Full Changelog**: https://github.com/KeYProject/key/compare/KeY-2.10.0...nightly
