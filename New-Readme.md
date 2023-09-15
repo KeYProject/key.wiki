@@ -36,11 +36,7 @@ If you encounter problems, feel free to them in.
 * Java 17+ since KeY 2.12.0
   * Version 11 for KeY 2.12.0 or older release
 * Optionally, KeY can make use of the following binaries:
-  * SMT Solvers:
-    * [Z3](https://github.com/Z3Prover/z3#z3)
-    * [CVC5](https://cvc5.github.io/)
-    * [CVC4](https://cvc4.github.io/)
-    * [Princess](http://www.philipp.ruemmer.org/princess.shtml)
+  * SMT Solvers: [Z3](https://github.com/Z3Prover/z3#z3), [CVC5](https://cvc5.github.io/), [CVC4](https://cvc4.github.io/) [Princess](http://www.philipp.ruemmer.org/princess.shtml)
 
 ## Building 
 
