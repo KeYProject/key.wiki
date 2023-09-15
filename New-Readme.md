@@ -10,6 +10,8 @@ For more information refer to the
 * [Homepage](https://key-project.org) 
 * [The second KeY book](https://www.key-project.org/thebook2/)
 * [Developer Documentation](https://keyproject.github.io/key-docs/)
+* Success Stories: [Bug found in TimSort](http://www.envisage-project.eu/proving-android-java-and-python-sorting-algorithm-is-broken-and-how-to-fix-it/), [Verification of `java.util.IdentityHashMap`](https://doi.org/10.1007/978-3-031-07727-2_4), [Google Award for bug in `LinkedList`](https://www.key-project.org/2023/07/23/cwi-researchers-win-google-award-for-finding-a-bug-in-javas-linkedlist-using-key/)
+
 
 You can find the releases on [Github](https://github.com/keyproject/key/releases) or on [Maven Central](https://mvnrepository.com/artifact/org.key-project)
 
@@ -18,6 +20,8 @@ Feel free to use the project templates to get starting using KeY:
 * [For Verification Projects](https://github.com/KeYProject/verification-project-template)
 * [Using as a Library](https://github.com/KeYProject/key-java-example)
 * [Using as a Symbolic Execution](https://github.com/KeYProject/key-symbex-example)
+
+
 
 # Help Requests, Issues and Bug Reports
 
