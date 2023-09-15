@@ -7,6 +7,8 @@ This manual describes the steps of creating a KeY release.
 
    * Create a Pull Request from `key-2.X.Y` back to `main`
 
+   * Increment the version number on `main`. 
+
 2. **Testing**. Freeze the software. 
 
 3. Update the version number in the readme. 
@@ -36,9 +38,43 @@ This manual describes the steps of creating a KeY release.
    ```
    $ gradle publish 
    ```
-   (do not use `--parallel`) This commands creates a staging repository in Nexus, that you need to close and commit. Please read the OSSRH guide for setup and to proceed.
+   (do not use `--parallel`) This commands creates a staging repository in Nexus, that you need to close and commit. [Please read the OSSRH guide for setup and to proceed](https://central.sonatype.org/publish/publish-guide/#releasing-to-central).
 
 7. Announce: Send an announcement on following channels.
    - key-project.org: News entry
    - key-all@: E-Mail 
+
+
+## Post-Release
+
+1. Merge the bug fixes on the release branch back into `main`.
+
+
+----
+
+## Email for ML
+
+```
+Dear friends of KeY,
+
+It is our pleasure to present the new release 2.X.Y of KeY, your
+favourite Java verification application.
+
+    https://github.com/KeYProject/key/releases/latest
+
+Thanks to the effort of researchers and student assistants who invested
+a great deal of work into KeY since the last release, we can now proudly
+present a new version which
+
+<some new fancy features>
+
+Thanks for everyone's effort! especially for the particular energy
+invested during the last few weeks on last-minute fixes and polishes to
+the tool. Thanks, Alexander and Wolfram for finalising the release.
+
+Best regards,
+   <name>
+```
+
+
    
