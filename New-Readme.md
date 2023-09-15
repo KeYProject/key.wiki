@@ -47,46 +47,15 @@ if you plan to make changes here.
 
 ### Obtain a runnable version of KeY
 
+You can create the single jar-version, aka *fat jar*, of KeY with `./gradlew :key.ui:shadowJar`. The file is generated in `key.ui/build/libs/key-*-exe.jar`.
 
+Further tasks of generated are 
 
-1. With `./gradlew key.ui:run` you can run the user interface of KeY directly from the repository. 
-   Use `./gradlew key.ui:run --args='--experimental'` to enable experimental features.
+* `./gradlew key.ui:run` to start the the user interface directly. You can submit program arguments with `--args`, e.g., `./gradlew key.ui:run --args='--experimental'`.
 
-2. Use `./gradlew classes` to compile KeY, which includes running JavaCC and Antlr.
-   Likewise, use `./gradlew testClasses` if you also want to compile the JUnit test classes.
+* Execute all tests with `./gradlew test` or `./gradlew testFast`. Be aware that this will usually take multiple hours to complete.
 
-3. Test your installation with `./gradlew test`. Be aware that this will usually take multiple hours to complete.
-   With `./gradlew testFast`, you can run a more lightweight test suite that should complete in a few minutes.
+# Contributing KeY
 
-   You can select a specific test case with the `--tests` argument. Wildcards are allowed.
-   ```sh
-   ./gradlew :key.<subproject>:test --tests "<class>.<method>"
-   ```
-
-   You can debug KeY by adding the `--debug-jvm` option, then attaching a debugger at `localhost:5005`.
-
-4. You can create a single jar-version, aka *fat jar*, of KeY with
-   ```sh
-   ./gradlew :key.ui:shadowJar
-   ```
-   The file is generated in `key.ui/build/libs/key-*-exe.jar`.
-
-5. A distribution is build with
-   ```sh
-   ./gradlew :key.ui:installDist :key.ui:distZip
-   ```
-   The distribution can be tested by calling `key.ui/install/key/bin/key.ui`
-   and is zipped in `key.ui/build/distributions`.
-
-   The distribution gives you potential of using single jar files.
-
-# Developing KeY
-
-* Quality is automatically assessed using [SonarQube](https://sonarqube.org) on each pull request.
-  The results of the assessments (pass/fail) can be inspected in the checks section of the PR.
-
-  The rules and quality gate are maintained by Alexander Weigl
-  <weigl@kit.edu> currently.
-
-* More guideline and documentation for the KeY development can be found under
+Feel free to submit [Pull Requests](https://github.com/KeYProject/key/pulls) via Github. Pull Requests are assessed using an automatically tests, formatting and static source checkers. More guideline and documentation for the KeY development can be found under
 [key-docs](https://keyproject.github.io/key-docs/devel/).
