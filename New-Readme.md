@@ -1,43 +1,57 @@
 # KeY -- Deductive Java Program Verifier
 
 [![Tests](https://github.com/KeYProject/key/actions/workflows/tests.yml/badge.svg)](https://github.com/KeYProject/key/actions/workflows/tests.yml) [![CodeQL](https://github.com/KeYProject/key/actions/workflows/codeql.yml/badge.svg)](https://github.com/KeYProject/key/actions/workflows/codeql.yml) [![CodeQuality](https://github.com/KeYProject/key/actions/workflows/code_quality.yml/badge.svg)](https://github.com/KeYProject/key/actions/workflows/code_quality.yml) 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/7794/badge)](https://www.bestpractices.dev/projects/7794)
 
-This repository contains the interactive theorem prover "KeY" for the verification of Java programs.
+This repository is the home of the interactive theorem prover KeY, which allows you to apply formal verification techniques on Java programs. KeY comes as a standalone GUI application, which allows you to verify the functional of Java using the Java Modeling Language. But KeY can also be used as a library. 
 
-You can find more information about KeY on https://key-project.org or use the
-documentation in the companion repository [key-docs](https://github.com/KeYProject/key-docs).
-The content of the latter is also available as HTML version under https://keyproject.github.io/key-docs/.
+For more information refer to the 
 
-The current version of KeY is 2.10.0, licensed under GPL v2.
+* [Homepage](https://key-project.org) 
+* [The second KeY book](https://www.key-project.org/thebook2/)
+* [Developer Documentation](https://keyproject.github.io/key-docs/)
 
+You can find the releases on [Github](https://github.com/keyproject/key/releases) or on [Maven Central](https://mvnrepository.com/artifact/org.key-project)
+
+Feel free to use the project templates to get starting using KeY:
+
+* [For Verification Projects](https://github.com/KeYProject/verification-project-template)
+* [Using as a Library](https://github.com/KeYProject/key-java-example)
+* [Using as a Symbolic Execution](https://github.com/KeYProject/key-symbex-example)
+
+# Help Requests, Issues and Bug Reports
+
+If you encounter problems, feel free to them in. 
+
+* For bug reports you should use the [issue tracker](https://github.com/KeYProject/key/issues). 
+  If you may want to send confidential information or file in a vulnerability, you should use <support@key-project.org>. 
+
+* For discussions, you may want to subscribe and use the mailing list <key-all@lists.informatik.kit.edu> or just use 
+  [Github discussions](https://github.com/KeYProject/key/discussions)
 
 ## Requirements
 
 * Hardware: >=2 GB RAM
 * Operating System: Linux/Unix, MacOSX, Windows
-* Java SE 11 or newer
+* Java 17+ since KeY 2.12.0
+  * Version 11 for KeY 2.12.0 or older release
 * Optionally, KeY can make use of the following binaries:
   * SMT Solvers:
     * [Z3](https://github.com/Z3Prover/z3#z3)
-    * [cvc5](https://cvc5.github.io/)
+    * [CVC5](https://cvc5.github.io/)
     * [CVC4](https://cvc4.github.io/)
     * [Princess](http://www.philipp.ruemmer.org/princess.shtml)
 
-## Content of the KeY folder
+## Building 
 
-This folder provides a [gradle](https://gradle.org)-managed project following
+KeY is build with [gradle](https://gradle.org) and therefore follows the 
 [Maven's standard folder layout](https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html).
-There are several subprojects in this folder. In general, every `key.*/` subproject contains a core component of KeY.
-Additional and optional components are in `keyext.*/` folders. The file `build.gradle` is the root build script
-describing the dependencies and common build tasks for all subprojects.
-
-`key.util`, `key.core` and `key.ui` are the base for the product "KeY Prover". Special care is needed
+KeY consists of multiple modules. Modules starting with `key.` contains a core component of KeY, in contrast optional extensions start with `keyext.`. The modules `key.util`, `key.core` and `key.ui` are the base for the product "KeY Prover". Special care is needed
 if you plan to make changes here.
 
+### Obtain a runnable version of KeY
 
-## Compile and Run KeY
 
-Assuming you are in the directory of this README file, you can create a runnable and deployable version with one of these commands:
 
 1. With `./gradlew key.ui:run` you can run the user interface of KeY directly from the repository. 
    Use `./gradlew key.ui:run --args='--experimental'` to enable experimental features.
@@ -80,26 +94,3 @@ Assuming you are in the directory of this README file, you can create a runnable
 
 * More guideline and documentation for the KeY development can be found under
 [key-docs](https://keyproject.github.io/key-docs/devel/).
-
-
-
-# Issues and Bug Reports
-
-If you encounter problems, please send a message to support@key-project.org
-
-
-
-# License Remark
-
-```
-This is the KeY project - Integrated Deductive Software Design
-Copyright (C) 2001-2011 Universität Karlsruhe, Germany
-						Universität Koblenz-Landau, Germany
-						and Chalmers University of Technology, Sweden
-Copyright (C) 2011-2023 Karlsruhe Institute of Technology, Germany
-						Technical University Darmstadt, Germany
-						Chalmers University of Technology, Sweden
-
-The KeY system is protected by the GNU General Public License.
-See LICENSE.TXT for details.
-```
