@@ -1,4 +1,4 @@
-# KeY -- Deductive Java Program Verifier
+# KeY - Deductive Java Program Verifier
 
 [![Tests](https://github.com/KeYProject/key/actions/workflows/tests.yml/badge.svg)](https://github.com/KeYProject/key/actions/workflows/tests.yml) [![CodeQL](https://github.com/KeYProject/key/actions/workflows/codeql.yml/badge.svg)](https://github.com/KeYProject/key/actions/workflows/codeql.yml) [![CodeQuality](https://github.com/KeYProject/key/actions/workflows/code_quality.yml/badge.svg)](https://github.com/KeYProject/key/actions/workflows/code_quality.yml) 
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/7794/badge)](https://www.bestpractices.dev/projects/7794)
