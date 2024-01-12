@@ -11,5 +11,9 @@
 * JML-based Invariant dialog
 * Recoder-Removal
 * Verification Template
+* Error reporting:
+  * Error messages
+  * Reported error locations
+  * Error dialog etc.
 
 ## Social Events
