@@ -8,12 +8,12 @@
 
 ## Topics
 
-* JML-based Invariant dialog
-* Recoder-Removal
-* Verification Template
-* Error reporting:
-  * Error messages
-  * Reported error locations
-  * Error dialog etc.
+* JML-based Invariant Dialog -- Having an Invariant Dialog that follows the loop specification/clauses of JML and allows also to enter JML formula might provide an user-friendlier experience. 
+
+
+* Verification Template -- Providing the best suitable environment for making the side-task of Java verification an ease. 
+
+* Recoder Removal -- We should try to make progress on the removal of the Recoder framework in favor of the javaparser. Current state is debugging and fixing of pattern expression. 
+
 
 ## Social Events
