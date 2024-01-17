@@ -2,6 +2,8 @@
 
 21/22. Februrary 2024
 
+both days: 10:00 am - 6:00 pm
+
 ## Venue
 
 Karlsruhe
