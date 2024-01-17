@@ -17,7 +17,7 @@ Karlsruhe
 
 * Recoder Removal -- We should try to make progress on the removal of the Recoder framework in favor of the javaparser. Current state is debugging and fixing of pattern expression.
 
-* In the repo, there is a tag `HacKeYthon`. Please mark candidate topics!
+* In the repo, there is a tag `HacKeYthon`. Please mark candidate issues and feature requests!
 
 
 ## Social Events
