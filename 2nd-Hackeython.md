@@ -15,7 +15,9 @@ Karlsruhe
 
 * Verification Template -- Providing the best suitable environment for making the side-task of Java verification an ease. 
 
-* Recoder Removal -- We should try to make progress on the removal of the Recoder framework in favor of the javaparser. Current state is debugging and fixing of pattern expression. 
+* Recoder Removal -- We should try to make progress on the removal of the Recoder framework in favor of the javaparser. Current state is debugging and fixing of pattern expression.
+
+* In the repo, there is a tag `HacKeYthon`. Please mark candidate topics!
 
 
 ## Social Events
