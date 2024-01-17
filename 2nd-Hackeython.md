@@ -4,7 +4,7 @@
 
 ## Venue
 
-???
+Karlsruhe
 
 ## Topics
 
