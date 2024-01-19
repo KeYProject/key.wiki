@@ -12,6 +12,7 @@ Karlsruhe
 
 * JML-based Invariant Dialog -- Having an Invariant Dialog that follows the loop specification/clauses of JML and allows also to enter JML formula might provide an user-friendlier experience. 
 
+* Error Reporting
 
 * Verification Template -- Providing the best suitable environment for making the side-task of Java verification an ease. 
 
