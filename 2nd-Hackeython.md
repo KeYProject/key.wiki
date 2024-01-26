@@ -20,6 +20,8 @@ Karlsruhe
 
 * Remote Procedure API -- Infrastructure on KeY side ready, need a client in Python or other language
 
+* 'System.out.println*' und häufig benötigte Systemfunktionen (wie ArraytoString) in JavaRedux deklarieren und u.U. teilweise auch spezifizieren 
+
 * In the repo, there is a tag `HacKeYthon`. Please mark candidate issues and feature requests!
 
 
