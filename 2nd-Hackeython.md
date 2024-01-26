@@ -18,6 +18,8 @@ Karlsruhe
 
 * Recoder Removal -- We should try to make progress on the removal of the Recoder framework in favor of the javaparser. Current state is debugging and fixing of pattern expression.
 
+* Remote Procedure API -- Infrastructure on KeY side ready, need a client in Python or other language
+
 * In the repo, there is a tag `HacKeYthon`. Please mark candidate issues and feature requests!
 
 
