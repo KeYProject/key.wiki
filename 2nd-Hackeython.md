@@ -26,3 +26,6 @@ Karlsruhe
 
 
 ## Social Events
+
+* Suggestions:
+  * Vogelbräu 
