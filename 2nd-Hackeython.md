@@ -25,7 +25,7 @@ Karlsruhe
 * In the repo, there is a tag `HacKeYthon`. Please mark candidate issues and feature requests!
 
 * Idea: Look at how invariant/spec generation tools can be incorporated into the KeY workflow. ChatGPT, Daikon, ... That would be more playing around with what is there. *Expected output:* Recommendations on if/how such invariant candidate generators can be included into KeY easily.
-**Shepard: Michael**
+**Shepard: Michael(?)**
 
 ## Social Events
 
