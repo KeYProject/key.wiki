@@ -31,6 +31,8 @@ Karlsruhe
 
 * Idea: Verification from the perspective of an algorithm verification engineer.
 
+* Idea: Destructors (observers) for user-defined ADTS. **Shepard: Mattias (?) (Alexander who implemented ADTs (?))**
+
 ## Social Events
 
 * Suggestions:
