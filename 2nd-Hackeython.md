@@ -27,7 +27,7 @@ Karlsruhe
 * Idea: Look at how invariant/spec generation tools can be incorporated into the KeY workflow. ChatGPT, Daikon, ... That would be more playing around with what is there. *Expected output:* Recommendations on if/how such invariant candidate generators can be included into KeY easily.
 **Shepard: Michael(?)**
 
-* Idea: Visions on how the project management workflow is to look in the future.
+* Idea: Visions on how the project management workflow is to look in the future. **Shepard: Daniel**
 
 * Idea: Verification from the perspective of an algorithm verification engineer.
 
