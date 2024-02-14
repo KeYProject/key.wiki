@@ -46,8 +46,8 @@ Karlsruhe
 
 #### PRs
 * Revive work on Polymorphic Sorts [#3384](../../issues/3384)
-* Introduce relevant JML aliases ('assigns', loop_modifies' and 'loop_writes') [#3365](../../issues/3365)
-* Create a JSON-RPC for KeY #3303 [#3303](../../issues/3303)
+* Introduce relevant JML aliases ('assigns', 'loop_modifies' and 'loop_writes') [#3365](../../issues/3365)
+* Create a JSON-RPC for KeY [#3303](../../issues/3303)
 
 
 ## Social Event
