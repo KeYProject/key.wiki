@@ -7,3 +7,11 @@ In principle, there is the solution to provide a custom Java library with the `\
 
 ## Idea
 The idea of this working group is to extend JavaRedux (the fragment of the Java Class Library shipped with KeY) in such a way that the most commonly needed classes are present. In addition to the Java method signatures, this may also include contracts. However, it is an open task to decide how exactly these contracts should look like: For example, for "System.out.println()" full functional specification will not be possible, but we need to come up with an abstraction (which might even be "unsound", e.g. state `assignable \nothing` in this case).
+
+## Possible Discussion Points
+* Which classes/fields/methods do we want to support?
+* What to do with imports (from the Java library)? Shall we dynamically generate contracts (as long as javac can parse the file, i.e., the syntax element stems from JCL)?
+* Should there be several modes? E.g., sound default contracts (`assignable \everything`), "unsound" contracts¹ that allow us to "easily skip" debug method calls during verification (`assignable \(strictly_)nothing`).
+* What shall be error/warning messages?
+
+¹) Maybe, they are not really unsound, but introduce additional assumptions, such as that the state of the console is not part of the state of the program.
