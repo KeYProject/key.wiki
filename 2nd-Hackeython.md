@@ -20,7 +20,7 @@ Karlsruhe
 
 * Remote Procedure API -- Infrastructure on KeY side ready, need a client in Python or other language **Shepard: Alexander**
 
-* How to deal with missing library functions such as `System.out.println*` and other frequently used system functions (e.g. Arrays.toString())? **Shepard: Wolfram** [Topic Page](https://github.com/KeYProject/key/wiki/2nd-Hackeython-Working-Group:-Library-Functions)
+* How to deal with missing library functions such as `System.out.println*` and other frequently used system functions (e.g. Arrays.toString())? **Shepard: Wolfram** [Topic Page](https://github.com/KeYProject/key/wiki/Hackeython-Working-Group:-Library-Functions)
 
 * Idea: Look at how invariant/spec generation tools can be incorporated into the KeY workflow. ChatGPT, Daikon, ... That would be more playing around with what is there. *Expected output:* Recommendations on if/how such invariant candidate generators can be included into KeY easily.
 **Shepard: Michael(?)**
