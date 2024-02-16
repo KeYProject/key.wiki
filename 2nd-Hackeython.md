@@ -14,18 +14,16 @@ Karlsruhe
 
 * Error Reporting  **Shepard: Matthias**
 
-* Verification Template -- Providing the best suitable environment for making the side-task of Java verification an ease. **Shepard: Alexander**
-
-* Recoder Removal -- We should try to make progress on the removal of the Recoder framework in favor of the javaparser. Current state is debugging and fixing of pattern expression. **Shepard: Alexander**
+* Visions on how the project management workflow is to look in the future. **Shepard: Daniel**
+  * Verification Template -- Providing the best suitable environment for making the side-task of Java verification an ease.
 
 * Remote Procedure API -- Infrastructure on KeY side ready, need a client in Python or other language **Shepard: Alexander**
 
 * How to deal with missing library functions such as `System.out.println*` and other frequently used system functions (e.g. Arrays.toString())? **Shepard: Wolfram** [Topic Page](https://github.com/KeYProject/key/wiki/Hackeython-Working-Group:-Library-Functions)
 
-* Idea: Look at how invariant/spec generation tools can be incorporated into the KeY workflow. ChatGPT, Daikon, ... That would be more playing around with what is there. *Expected output:* Recommendations on if/how such invariant candidate generators can be included into KeY easily.
+* Look at how invariant/spec generation tools can be incorporated into the KeY workflow. ChatGPT, Daikon, ... That would be more playing around with what is there. *Expected output:* Recommendations on if/how such invariant candidate generators can be included into KeY easily.
 **Shepard: Michael**
 
-* Idea: Visions on how the project management workflow is to look in the future. **Shepard: Daniel**
 
 * Idea: Verification from the perspective of an algorithm verification engineer.
 
