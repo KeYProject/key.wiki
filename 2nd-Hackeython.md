@@ -38,16 +38,16 @@ Karlsruhe
 
 ### Issues/PRs
 #### Issues
-* Support for JML `TYPE` [#3407](../../issues/3407)
-* Missing rule for type of array [#3389](../../issues/3389)
-* AutoModeAction cannot be started when proof tree or task tree is selected [#3208](../../issues/3208)
-* add nice-to-write syntactic sugar for sequence construction [#395](../../issues/395)
-* Non-trivial diverges clauses make you prove things twice. [#29](../../issues/29)
+* Support for JML `TYPE` [#3407](../issues/3407)
+* Missing rule for type of array [#3389](../issues/3389)
+* AutoModeAction cannot be started when proof tree or task tree is selected [#3208](../issues/3208)
+* add nice-to-write syntactic sugar for sequence construction [#395](../issues/395)
+* Non-trivial diverges clauses make you prove things twice. [#29](../issues/29)
 
 #### PRs
-* Revive work on Polymorphic Sorts [#3384](../../issues/3384)
-* Introduce relevant JML aliases ('assigns', 'loop_modifies' and 'loop_writes') [#3365](../../issues/3365)
-* Create a JSON-RPC for KeY [#3303](../../issues/3303)
+* Revive work on Polymorphic Sorts [#3384](../issues/3384)
+* Introduce relevant JML aliases ('assigns', 'loop_modifies' and 'loop_writes') [#3365](../issues/3365)
+* Create a JSON-RPC for KeY [#3303](../issues/3303)
 
 
 ## Social Event
