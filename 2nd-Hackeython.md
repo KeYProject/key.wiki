@@ -24,11 +24,9 @@ Karlsruhe
 * Look at how invariant/spec generation tools can be incorporated into the KeY workflow. ChatGPT, Daikon, ... That would be more playing around with what is there. *Expected output:* Recommendations on if/how such invariant candidate generators can be included into KeY easily.
 **Shepard: Michael**
 
-* Destructors (observers) for user-defined ADTS. **Shepard: Mattias **
+* Destructors (observers) for user-defined ADTS. **Shepard: Mattias**
 
 * Idea (WP/MU will discuss): SMT translation without type embedding/hierarchy (u2i, i2u functions etc.) **Shepard: Wolfram**
-
-* Idea: Organizing sorts/functions/predicates and taclets in "theories" **Shepard: Wolfram (?)**: The idea would be that instead of the current taclet base where (nearly) all taclets are loaded by default, the standard .key files are organized in a hierarchy (via includes). If now for example the user loads the aunt agatha example, the .key file would contain something like `\include "FOL";` (which again would include PROP). Another benefit would be that this would provide clear namespaces for symbols. **Caveat: I am not sure if this topic is simple enough for the HacKeYthon. We would also probably need knowledge from Alexander about the KeYParser and name resolution.** 
 
 
 ### Issues/PRs
