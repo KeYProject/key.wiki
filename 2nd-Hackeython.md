@@ -14,7 +14,7 @@ Karlsruhe
 
 * Error Reporting  **Shepard: Matthias**
 
-* Visions on how the project management workflow is to look in the future. **Shepard: Daniel**
+* Visions on how the project management workflow is to look in the future. **Shepard: Daniel**. [Topic page](https://github.com/KeYProject/key/wiki/Hackeython-Working-Group:-Project-Management)
   * Verification Template -- Providing the best suitable environment for making the side-task of Java verification an ease.
 
 * Remote Procedure API -- Infrastructure on KeY side ready, need a client in Python or other language **Shepard: Alexander**
