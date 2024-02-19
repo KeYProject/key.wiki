@@ -21,7 +21,7 @@ Wednesday at 7pm: Dinner at Vogelbräu
 ### Larger Group Topics
 * JML-based Invariant Dialog -- Having an Invariant Dialog that follows the loop specification/clauses of JML and allows also to enter JML formula might provide a user-friendlier experience.  **Shepard: Richard**
 
-* Error Reporting **Shepard: Mattias**
+* Error Reporting **Shepard: Mattias** [[Topic page|Hackeython Working Group: Error reporting]]
 
 * Visions on how the project management workflow is to look in the future. **Shepard: Daniel**. [Topic page](https://github.com/KeYProject/key/wiki/Hackeython-Working-Group:-Project-Management)
   * Verification Template -- Providing the best suitable environment for making the side-task of Java verification an ease.
