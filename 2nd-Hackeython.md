@@ -2,12 +2,16 @@
 ### Days
 
 21/22 February 2024
+
 both days: 10:00 am - 6:00 pm
 
 ### Venue
 Am Fasanengarten 5
+
 76131 Karlsruhe
+
 Building 50.34
+
 Lab room 201
 
 ### Social Event
