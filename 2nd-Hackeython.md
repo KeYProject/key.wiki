@@ -1,12 +1,17 @@
-## Days
+## Organization
+### Days
 
-21/22. Februrary 2024
-
+21/22 February 2024
 both days: 10:00 am - 6:00 pm
 
-## Venue
+### Venue
+Am Fasanengarten 5
+76131 Karlsruhe
+Building 50.34
+Lab room 201
 
-Karlsruhe
+### Social Event
+Wednesday at 7pm: Dinner at Vogelbräu 
 
 ## Topics
 ### Larger Group Topics
@@ -26,23 +31,12 @@ Karlsruhe
 
 * Destructors (observers) for user-defined ADTS. **Shepard: Mattias**
 
-* Idea (WP/MU will discuss): SMT translation without type embedding/hierarchy (u2i, i2u functions etc.) **Shepard: Wolfram**
+* SMT translation without type embedding/hierarchy (u2i, i2u functions etc.) **Shepard: Wolfram**
 
 
-### Issues/PRs
-#### Issues
-* Support for JML `TYPE` [#3407](../issues/3407)
-* Missing rule for type of array [#3389](../issues/3389)
-* AutoModeAction cannot be started when proof tree or task tree is selected [#3208](../issues/3208)
-* add nice-to-write syntactic sugar for sequence construction [#395](../issues/395)
-* Non-trivial diverges clauses make you prove things twice. [#29](../issues/29)
+### Issues/PRs for the Bug Fixing Sprint
 
-#### PRs
-* Revive work on Polymorphic Sorts [#3384](../issues/3384)
-* Introduce relevant JML aliases ('assigns', 'loop_modifies' and 'loop_writes') [#3365](../issues/3365)
-* Create a JSON-RPC for KeY [#3303](../issues/3303)
+This page shows a list of bugs and existing (unfinished) PRs that might be good candidates for tasks to tackle during the HacKeYthon:
 
+https://github.com/orgs/KeYProject/projects/11/views/1?layout=board
 
-## Social Event
-
-* Wednesday at 7pm: Dinner at Vogelbräu 
