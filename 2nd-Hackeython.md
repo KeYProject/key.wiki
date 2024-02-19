@@ -33,7 +33,7 @@ Wednesday at 7pm: Dinner at Vogelbräu
 * Look at how invariant/spec generation tools can be incorporated into the KeY workflow. ChatGPT, Daikon, ... That would be more playing around with what is there. *Expected output:* Recommendations on if/how such invariant candidate generators can be included into KeY easily.
 **Shepard: Michael**
 
-* Destructors (observers) for user-defined ADTS. **Shepard: Mattias**
+* Destructors (observers) for user-defined ADTS. **Shepard: Mattias** [[Topic page|Hackeython Working Group: ADT Observers]]
 
 * SMT translation without type embedding/hierarchy (u2i, i2u functions etc.) **Shepard: Wolfram**
 
