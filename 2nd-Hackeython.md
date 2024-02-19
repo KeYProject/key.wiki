@@ -10,9 +10,9 @@ Karlsruhe
 
 ## Topics
 ### Larger Group Topics
-* JML-based Invariant Dialog -- Having an Invariant Dialog that follows the loop specification/clauses of JML and allows also to enter JML formula might provide an user-friendlier experience.  **No shephard needed.**
+* JML-based Invariant Dialog -- Having an Invariant Dialog that follows the loop specification/clauses of JML and allows also to enter JML formula might provide a user-friendlier experience.  **Shepard: Richard**
 
-* Error Reporting  **Shepard: Matthias**
+* Error Reporting **Shepard: Mattias**
 
 * Visions on how the project management workflow is to look in the future. **Shepard: Daniel**. [Topic page](https://github.com/KeYProject/key/wiki/Hackeython-Working-Group:-Project-Management)
   * Verification Template -- Providing the best suitable environment for making the side-task of Java verification an ease.
