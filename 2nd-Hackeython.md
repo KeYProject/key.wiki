@@ -19,7 +19,7 @@ Wednesday at 7pm: Dinner at Vogelbräu
 
 ## Topics
 ### Larger Group Topics
-* JML-based Invariant Dialog -- Having an Invariant Dialog that follows the loop specification/clauses of JML and allows also to enter JML formula might provide a user-friendlier experience.  **Shepard: Richard**
+* JML-based Invariant Dialog -- Having an Invariant Dialog that follows the loop specification/clauses of JML and allows also to enter JML formula might provide a user-friendlier experience.  **Shepard: Richard** [[Topic page|Hackeython Working Group: JML Invariant Dialog]]
 
 * Error Reporting **Shepard: Mattias** [[Topic page|Hackeython Working Group: Error reporting]]
 
