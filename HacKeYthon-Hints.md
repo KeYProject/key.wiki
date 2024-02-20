@@ -7,7 +7,7 @@ A good group workflow for the HacKeYthon would be as follows:
 3. When the work is done, and you have a finished feature/bug fix, please create a **pull request** (with a suitable description) into the main repo of KeY.
 
 ## Project Board
-* If you are working on an issue that is listed in the [project board](https://github.com/orgs/KeYProject/projects/11/views/1?layout=board), please move it to the "In Progress" stage, such that others know it is being worked on.
+* If you are working on an issue that is listed in the [project board](https://github.com/orgs/KeYProject/projects/11/views/1?layout=board), please move it to the according stage ("In Progress", "Done"), such that others know it is being worked on/finished.
 * If you can not edit the board directly, please ask somebody from the core team.
 
 ## General KeY Development
