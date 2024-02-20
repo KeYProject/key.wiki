@@ -2,6 +2,9 @@
 Information about the organization of the event (such as schedule and venue) can be found on the KeY website: https://www.key-project.org/2nd-hackeython-2024/
 
 ## Topics
+
+Some hints for the work in groups and KeY development in general are collected here: [[HacKeYthon-Hints]]
+
 ### Larger Group Topics
 * JML-based Invariant Dialog -- Having an Invariant Dialog that follows the loop specification/clauses of JML and allows also to enter JML formula might provide a user-friendlier experience.  **Shepard: Richard** [[Topic page|Hackeython Working Group: JML Invariant Dialog]]
 
