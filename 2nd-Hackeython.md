@@ -26,8 +26,6 @@ Wednesday at 7pm: Dinner at Vogelbräu
 * Visions on how the project management workflow is to look in the future. **Shepard: Daniel**. [Topic page](https://github.com/KeYProject/key/wiki/Hackeython-Working-Group:-Project-Management)
   * Verification Template -- Providing the best suitable environment for making the side-task of Java verification an ease.
 
-* Remote Procedure API -- Infrastructure on KeY side ready, need a client in Python or other language **Shepard: Alexander**
-
 * How to deal with missing library functions such as `System.out.println*` and other frequently used system functions (e.g. Arrays.toString())? **Shepard: Wolfram** [Topic Page](https://github.com/KeYProject/key/wiki/Hackeython-Working-Group:-Library-Functions)
 
 * Look at how invariant/spec generation tools can be incorporated into the KeY workflow. ChatGPT, Daikon, ... That would be more playing around with what is there. *Expected output:* Recommendations on if/how such invariant candidate generators can be included into KeY easily.
