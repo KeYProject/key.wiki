@@ -9,8 +9,10 @@ The current situation has the following problems:
 
 # Goal
 
-1. **Main Goal** Implementation of a suitable (UI, error reporting) dialog for entering loop specifications using JML
-2. **Further Objectives**
+**Main Goal** 
+Implementation of a suitable (UI, error reporting) dialog for entering loop specifications using JML
+
+**Further Objectives**
  * allow to "override" a present loop invariant
  * support for both loop invariant rules (transformation and loop scopes)
  * permit saving and loading of proofs where the loop specification has been provided manually
