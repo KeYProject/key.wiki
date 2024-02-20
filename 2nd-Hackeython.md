@@ -1,21 +1,5 @@
 ## Organization
-### Days
-
-21/22 February 2024
-
-both days: 10:00 am - 6:00 pm
-
-### Venue
-Am Fasanengarten 5
-
-76131 Karlsruhe
-
-Building 50.34
-
-Lab room 201
-
-### Social Event
-Wednesday at 7pm: Dinner at Vogelbräu 
+Information about the organization of the event (such as schedule and venue) can be found on the KeY website: https://www.key-project.org/2nd-hackeython-2024/
 
 ## Topics
 ### Larger Group Topics
