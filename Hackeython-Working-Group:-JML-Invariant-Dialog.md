@@ -1,3 +1,5 @@
+**Shepard: Richard**
+
 # Motivation
 
 Currently, if no loop specification has been annotated using JML annotations in the source code, one can provide one using a specialised instantiation dialog for the loop invariant rule (transformation variant) using JavaDL syntax. 
