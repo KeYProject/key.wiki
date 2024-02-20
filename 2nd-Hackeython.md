@@ -20,7 +20,7 @@ Some hints for the work in groups and KeY development in general are collected h
 
 * Destructors (observers) for user-defined ADTS. **Shepard: Mattias** [[Topic page|Hackeython Working Group: ADT Observers]]
 
-* SMT translation without type embedding/hierarchy (u2i, i2u functions etc.) **Shepard: Wolfram**
+* SMT translation without type embedding/hierarchy (u2i, i2u functions etc.) **Shepard: Wolfram** [[Topic page|Hackeython-Working-Group:-SMT-Translation-without-Type-Embedding]]
 
 
 ### Issues/PRs for the Bug Fixing Sprint
