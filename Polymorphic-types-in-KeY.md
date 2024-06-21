@@ -30,6 +30,19 @@ functions {
 
 In the contravariant case, is the constant `seq[\bot] seqEmpty` then of one fixed type or is it a multi-typed constant like `seq[A] seqEmpty`. In KeY, we did this until now with an explicit (single) type argument like `A::seqEmpty`. Do we still need this? What about an empty map with two type parameters?
 
+What about the following?
+```
+\sorts {
+  \generic A;
+  seq[covariant A];
+  order[contravariant A];
+}
+
+\predicates {
+  isSorted(seq[A], order[A])
+}
+```
+Is then `isSorted(seqOfInt, orderOnObject)` allowed? What is A then?
 ## Requirements in Java
 
 * NOT `List<Person> <: List<Object>` 
