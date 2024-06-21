@@ -10,6 +10,7 @@ There is a 1st attempt already somewhere #3384. Some discussions should be made 
 ## For logic and data types
 * Thanks to immutability, they are (mostly?) covariant
 * Question of constraints on type parameters.
+* What if type system is not a lattice (-> like for Java Objects)
 
 Some interesting definitions:
 ```
@@ -35,6 +36,7 @@ In the contravariant case, is the constant `seq[\bot] seqEmpty` then of one fixe
 * BUT `List<? extends Person> <: List<? extends Object>`
 * similar but contravariant for `super`
 * Invariant originally, but can be made co- and contravariant in each of the type parameter positions
+* Probably have a syntactic notation for making an argument co/contravariant.
 
 # Concrete syntax in KeY
 
