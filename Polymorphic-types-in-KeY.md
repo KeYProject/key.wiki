@@ -43,6 +43,20 @@ What about the following?
 }
 ```
 Is then `isSorted(seqOfInt, orderOnObject)` allowed? What is A then?
+
+### The special case of `Map`
+
+Assume define the ADT `Map[A,B]` which is meant to model functions from A to B.
+Let us consider super and sub types of A and B and call them A_sup, A_sub, B_sup, B_sub.
+
+What subtyping is to be expected:
+1. `Map[A,B_sub] <: Map[A,B]` This relation is disputed the least. Unless maps are required to be surjections, going into the larger type is ok.
+2. `Map[A_super, B] <: Map[A,B]` If we consider maps as total functions then applicability as a total functions remains if the domain is restricted from A_super to A.
+3. `Map[A_sub, B] <: Map[A,B]` If we instead consider maps as partial functions, i.e. weakly functional collections of tuples, then it is admissible to widen the domain, not restrict it.
+
+With the two interpretations of `Map` the respective other view is "wrong". The declaration of type Map hence depends on the modelling and the use case ...
+
+
 ## Requirements in Java
 
 * NOT `List<Person> <: List<Object>` 
