@@ -1,0 +1,46 @@
+**Abstract.** The following note describes the discovered divergences in syntax and behavior between KeY-3.0.0 and its predecessor. While we try our best, breaking changes were inevitable. This note should help you, as a KeY user, to carry your existing proofs to major version 3. In the core, we migrated the whole Java processing from RecodeR (✝ 2012) to the [key-javaparser fork](https://github.com/wadoon/key-javaparser) of the [JavaParser project](https://github.com/javaparser/javaparser).
+
+## Naming of contracts in proof obligations
+
+You may encounter exceptions of the kind
+
+```
+java.lang.IllegalStateException: Contract not found: BinarySearch[BinarySearch::$search([I,int)].JML normal_behavior operation contract.0
+```
+
+The renaming of fields and methods has also impacted the contract naming. There are two main patterns:
+
+```diff
+ \proofObligation {
+-       "contract": "simple_evoting.Server[java.lang.Object::<inv>()].JML accessible clause.0",
++       "contract": "simple_evoting.Server[java.lang.Object::<$inv>()].JML accessible clause.0",
+        "class": "de.uka.ilkd.key.proof.init.DependencyContractPO",
+  }
+```
+
+Synthetic variables, like `<created>` or `<inv>`, had been rename. They are now starting with a dollar sign `$` and do not use the angle brackets. This prepares the use of polymorphic sorts, and generics within JavaDL. 
+
+> weigl: Why is it `<$inv>`?
+
+```diff
+ \proofObligation {
+-       "contract": "passwordfile.SecurePasswordFile[passwordfile.SecurePasswordFile::$userIndex()].JML accessible clause.0",
++       "contract": "passwordfile.SecurePasswordFile[passwordfile.SecurePasswordFile::userIndex()].JML accessible clause.0",
+        "class": "de.uka.ilkd.key.proof.init.DependencyContractPO",
+  }
+```
+
+**TODO** 
+
+**Suggestion:** Try to add a dollar `$` as a prefix to the field or method names. 
+
+## Naming of fields
+
+This is also valid if you address a field inside of JavaDL. 
+
+## More restricted JML
+
+New JML. Best JML. 
+
+
+* No modifier after return type or method name!
