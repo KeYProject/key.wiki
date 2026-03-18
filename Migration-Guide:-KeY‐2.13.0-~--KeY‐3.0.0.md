@@ -56,7 +56,7 @@ Free invariants:
 
 ## Saved proofs
 
-Saved proofs contain every rule application together with the instantiation of their schema variables. If instantiations were not found by matching (find or assumes), but externally provided by a user or the proof search strategies then the instantiation is given as a parseable string and may contain the (implicit) field and method naming conventions from KeY 2.x. In this case open the `.proof` file and edit the corresponding rule instantiation to use the new naming scheme.
+Saved proofs contain every rule application together with the instantiation of their schema variables. If instantiations were not found by matching (find or assumes), but externally provided by a user or the proof search strategies, then the instantiation is given as a parseable string and may contain the (implicit) field and method naming conventions from KeY 2.x. In this case, open the `.proof` file and edit the corresponding rule instantiation to use the new naming scheme.
 
 ```diff
 - (rule "allLeft" (formula "22") (inst "t=int::select(heap, IntOpt::final(null, IntOpt::$NONE), IntOpt::$value)"))
