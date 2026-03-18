@@ -44,7 +44,7 @@ In case of an implicit field like `created` which is declared in class **java.la
 * KeY 2.x syntax: `java.lang.Object::<created>`
 * KeY 3.0 syntax: `java.lang.Object::$created`
 
-A special case are invariant (and free invariants):
+A special case are invariants (and free invariants):
 * KeY 2.x syntax: `package.A::<inv>` (instance invariant) and `package.A::<$inv>` static invariant
 * KeY 3.0 syntax: `package.A::<$inv>` (instance invariant) and `package.A::<$staticInv>` static invariant  
 
