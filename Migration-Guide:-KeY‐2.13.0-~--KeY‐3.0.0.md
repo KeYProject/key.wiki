@@ -74,7 +74,8 @@ Class modifiers (`pure`, `strictly_pure`, `nullable_by_default`) on package-priv
 /*@ pure @*/  class A { ... }
 ```
 does not have any effect. 
-*Workarounds*: Do not use class level JML modifiers for package-private classes, but either attach modifier local to the relevant methods/fields etc. or if possible, make class `public`, `protected`
+
+*Workaround*: Do not use class level JML modifiers for package-private classes, but either attach modifier local to the relevant methods/fields etc. or if possible, make class `public`, `protected`
 
 ```Java
 public /*@ pure @*/ class A { ... }
