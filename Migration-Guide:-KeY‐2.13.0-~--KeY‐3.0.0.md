@@ -52,7 +52,7 @@ Free invariants:
 * KeY 2.x syntax: `package.A::<inv_free>` (free instance invariant) and `package.A::<$inv_free>` free static invariant
 * KeY 3.0 syntax: `package.A::<$inv_free>` (free instance invariant) and `package.A::<$staticInv_free>` free static invariant  
 
-**TODO**: Should we change the syntax for KeY 3.0 to `package.A::$inv` (instance invariant) and `package.A::$staticInv` static invariant  
+**TODO**: Should we change the syntax for KeY 3.0 to `package.A::$inv` (instance invariant) and `package.A::$staticInv` static invariant?
 
 ## Saved proofs
 
