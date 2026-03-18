@@ -67,5 +67,22 @@ Saved proofs contain every rule application together with the instantiation of t
 
 New JML. Best JML. 
 
+### Known Issues
+
+Class modifiers (`pure`, `strictly_pure`, `nullable_by_default`) on package-private classes are ignored, for example the pure in
+```Java
+/*@ pure @*/  class A { ... }
+```
+does not have any effect. 
+*Workarounds*: Do not use class level JML modifiers for package-private classes, but either attach modifier local to the relevant methods/fields etc. or if possible, make class `public`, `protected`
+
+```Java
+public /*@ pure @*/ class A { ... }
+```
+
+
+
+
+
 
 * No modifier after return type or method name!
