@@ -36,7 +36,14 @@ Synthetic variables, like `<created>` or `<inv>`, had been rename. They are now 
 
 ## Naming of fields
 
-This is also valid if you address a field inside of JavaDL. 
+The naming of scheme of fields has changed. Given a field **f** declared in class **package.A**:
+* KeY 2.x syntax: `package.A::$f`
+* KeY 3.0 syntax: `package.A::f`
+
+In case of an implicit field like `created` which is declared in class **java.lang.Object**:
+* KeY 2.x syntax: `java.lang.Object::<created>`
+* KeY 3.0 syntax: `java.lang.Object::$created`
+
 
 ## Saved proofs
 
