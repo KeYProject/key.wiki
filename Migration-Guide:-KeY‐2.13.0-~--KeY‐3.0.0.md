@@ -65,7 +65,11 @@ Saved proofs contain every rule application together with the instantiation of t
 
 ## More restricted JML
 
-New JML. Best JML. 
+With the new Java parser framework some (stricter) JML annotation requirements are required.
+
+### Stricter Position Requirements 
+
+* No modifier after return type or method name!
 
 ### Known Issues
 
@@ -86,4 +90,3 @@ public /*@ pure @*/ class A { ... }
 
 
 
-* No modifier after return type or method name!
