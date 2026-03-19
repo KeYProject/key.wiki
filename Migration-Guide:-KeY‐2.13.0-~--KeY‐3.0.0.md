@@ -63,13 +63,78 @@ Saved proofs contain every rule application together with the instantiation of t
 + (rule "allLeft" (formula "22") (inst "t=int::select(heap, IntOpt::final(null, IntOpt::#NONE), IntOpt::#value)"))
 ```
 
+A good try is `s/::$/::#/g`.
+
 ## More restricted JML
 
-With the new Java parser framework some (stricter) JML annotation requirements are required.
+With the new Java parser framework, we implemented new JML parsing strategy with stricter JML annotation placement requirements.
+A major problem of JML parsing is the assigning of JML entities to the appropiate Java AST nodes. Old framework misued comments for tracking JML annotations. In the new framework, we decided for a more robust approach which led to some restrictions. 
 
-### Stricter Position Requirements 
+First of all, JML annotations are a known token type in our Java Parser. This means, that `/*@ ... */` is not a comment anymore. It is recognize as a `JML_DOC` token. Such tokens are expected on certain positions:
 
-* No modifier after return type or method name!
+1. Top-level in compilation units, where types are declared.
+2. Inside of classes where the fields, methods,... are declared. 
+3. On places where a statement could appear. 
+4. In modifier lists, e.g., on classes, local declaration, methods, ...
+
+This forbids JML annotation in certain positions, but also lead to more deterministic behavior and a simpler node attachement. 
+The position of JML annotation is now tracked by the grammar.
+
+Following differences can be observed:
+
+### Modifiers
+
+The following used notation is not allowed anymore: 
+
+```java
+   public void /*@ helper */ m() { ... }
+```
+Note, that `helper` a modifier, and should be written in the list of modifiers. Correct is:
+
+```java
+   public /*@ helper */ void m() { ... }
+```
+
+### JML annotation are statements
+
+A chunk of JML annotations is a statement, and is treated as such. Following Java-JML is invalid:
+
+```java
+if( cond ) 
+  /*@ assert cond; */
+  print("cond is true");
+else 
+  print("cond is false");
+```
+As `/*@ assert cond; */` is treated as a statement, the next print-statement is not considered in the `then`-block. Hence, the else is dangling. The parser sees the following:
+
+```java
+if( cond ) {   /*@ assert cond; */ }
+print("cond is true");
+else 
+  print("cond is false");
+```
+
+Use braces to make things clear!
+
+```java
+if( cond ) {   /*@ assert cond; */ print("cond is true"); }
+else       {   print("cond is false");   }
+```
+
+This situation happens on `if`-statement and loops, but also on labled statements:
+
+```java
+k: /*@ loop_invariant true; */
+   while(true) ; 
+```
+The invariant annotation is the inner-statement of the labled statement, therefore, the label is not assigned to the loop. 
+In this case, bracing changes the semantics. The solution: the loop annotation goes before the labels
+
+```java
+/*@ loop_invariant true; */
+k: while(true) ; 
+```
 
 ### Known Issues
 
