@@ -136,15 +136,16 @@ In this case, bracing changes the semantics. The solution: the loop annotation g
 k: while(true) ; 
 ```
 
-### Known Issues
+### Known Issue: Class modifiers
 
-Class modifiers (`pure`, `strictly_pure`, `nullable_by_default`) on package-private classes are ignored, for example the pure in
+We are aware of the following bug in the parser: Class modifiers (`pure`, `strictly_pure`, `nullable_by_default`) on package-private classes lead to the abortion of parsing silently. For example, the `pure`-modifier in
+
 ```Java
 /*@ pure @*/  class A { ... }
 ```
-does not have any effect. 
 
-*Workaround*: Do not use class level JML modifiers for package-private classes, but either attach modifier local to the relevant methods/fields etc. or if possible, make class `public`, `protected`
+causes this effect. As a workaround: Do not use class-level JML modifiers for package-private classes, but either attach a modifier local to the relevant methods/fields etc. or if possible, use a Java modifier on this class like `public`, `protected`, `private`, `final`, ...
+The following works:
 
 ```Java
 public /*@ pure @*/ class A { ... }
