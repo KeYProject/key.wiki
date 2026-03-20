@@ -18,7 +18,7 @@ The renaming of fields and methods has also impacted the contract naming. There 
   }
 ```
 
-Synthetic variables, like `<created>` or `<inv>`, had been rename. They are now starting with a dollar sign `$` and do not use the angle brackets. This prepares the use of polymorphic sorts, and generics within JavaDL. 
+Synthetic variables, like `<created>` or `<inv>`, have been renamed. They start now with a dollar sign `$` and do not use the angle brackets. This prepares the use of polymorphic sorts, and generics within JavaDL. 
 
 > weigl: Why is it `<$inv>`?
 
@@ -70,14 +70,14 @@ A good try is `s/::$/::#/g`.
 With the new Java parser framework, we implemented new JML parsing strategy with stricter JML annotation placement requirements.
 A major problem of JML parsing is the assigning of JML entities to the appropiate Java AST nodes. Old framework misued comments for tracking JML annotations. In the new framework, we decided for a more robust approach which led to some restrictions. 
 
-First of all, JML annotations are a known token type in our Java Parser. This means, that `/*@ ... */` is not a comment anymore. It is recognize as a `JML_DOC` token. Such tokens are expected on certain positions:
+First of all, JML annotations are a known token type in our Java Parser. This means, that `/*@ ... */` is not a comment anymore. It is recognized as a `JML_DOC` token. Such tokens are expected on certain positions:
 
 1. Top-level in compilation units, where types are declared.
 2. Inside of classes where the fields, methods,... are declared. 
 3. On places where a statement could appear. 
 4. In modifier lists, e.g., on classes, local declaration, methods, ...
 
-This forbids JML annotation in certain positions, but also lead to more deterministic behavior and a simpler node attachement. 
+This forbids JML annotation in certain positions, but also leads to more deterministic behavior and a simpler node attachement. 
 The position of JML annotation is now tracked by the grammar.
 
 Following differences can be observed:
@@ -122,14 +122,14 @@ if( cond ) {   /*@ assert cond; */ print("cond is true"); }
 else       {   print("cond is false");   }
 ```
 
-This situation happens on `if`-statement and loops, but also on labled statements:
+This situation happens on `if`-statement and loops, but also on labeled statements:
 
 ```java
 k: /*@ loop_invariant true; */
    while(true) ; 
 ```
-The invariant annotation is the inner-statement of the labled statement, therefore, the label is not assigned to the loop. 
-In this case, bracing changes the semantics. The solution: the loop annotation goes before the labels
+The invariant annotation is the inner statement of the labeled statement; therefore, the label is not assigned to the loop. 
+In this case, putting braces around the statement that is labeled changes the semantics. The solution: the loop annotation goes before the labels.
 
 ```java
 /*@ loop_invariant true; */
