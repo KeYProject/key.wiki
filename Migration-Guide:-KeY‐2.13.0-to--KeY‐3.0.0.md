@@ -39,7 +39,7 @@ Synthetic variables, like `<created>` or `<inv>`, have been renamed. They start 
 | Kind | Description | KeY 2.x Syntax | KeY 3.0 Syntax |
 |------|-------------|----------------|----------------|
 | Regular field  | Field `f` declared <br> in `package.A` | `package.A::$f` | `package.A::#f` |
-| Implicit field | Field `created` <br> in `java.lang.Object` | `java.lang.Object::<created>` | `java.lang.Object::$created` |
+| Implicit field | Field `created` in <br> `java.lang.Object` | `java.lang.Object::<created>` | `java.lang.Object::$created` |
 | Instance Invariant | - | `java.lang.Object::<inv>` | `java.lang.Object::<$inv>` |
 | Static Invariant | - | `java.lang.Object::<$inv>` | `java.lang.Object::<$staticInv>` |
 | Free instance invariant | - | `java.lang.Object::<inv_free>` | `java.lang.Object::<$inv_free>` |
