@@ -45,12 +45,12 @@ In case of an implicit field like `created` which is declared in class **java.la
 * KeY 3.0 syntax: `java.lang.Object::$created`
 
 A special case are invariants (and free invariants):
-* KeY 2.x syntax: `java.lang.Object::<inv>` (instance invariant) and `java.lang.Object::<$inv>` static invariant
-* KeY 3.0 syntax: `java.lang.Object::<$inv>` (instance invariant) and `java.lang.Object::<$staticInv>` static invariant  
+* KeY 2.x syntax: `java.lang.Object::<inv>` (instance invariant) and `java.lang.Object::<$inv>` (static invariant)
+* KeY 3.0 syntax: `java.lang.Object::<$inv>` (instance invariant) and `java.lang.Object::<$staticInv>` (static invariant)
 
 Free invariants:
-* KeY 2.x syntax: `java.lang.Object::<inv_free>` (free instance inv.) and `java.lang.Object::<$inv_free>` free static inv.
-* KeY 3.0 syntax: `java.lang.Object::<$inv_free>` (free instance inv.) and `java.lang.Object::<$staticInv_free>` free static inv.  
+* KeY 2.x syntax: `java.lang.Object::<inv_free>` (free instance inv.) and `java.lang.Object::<$inv_free>` (free static inv.)
+* KeY 3.0 syntax: `java.lang.Object::<$inv_free>` (free instance inv.) and `java.lang.Object::<$staticInv_free>` (free static inv.)  
 
 **TODO**: Should we change the syntax for KeY 3.0 to `package.A::$inv` (instance invariant) and `package.A::$staticInv` static invariant?
 
