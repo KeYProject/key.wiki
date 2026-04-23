@@ -20,8 +20,6 @@ The renaming of fields and methods has also impacted the contract naming. There 
 
 Synthetic variables, like `<created>` or `<inv>`, have been renamed. They start now with a dollar sign `$` and do not use the angle brackets. This prepares the use of polymorphic sorts, and generics within JavaDL. 
 
-> weigl: Why is it `<$inv>`?
-
 ```diff
  \proofObligation {
 -       "contract": "passwordfile.SecurePasswordFile[passwordfile.SecurePasswordFile::$userIndex()].JML accessible clause.0",
