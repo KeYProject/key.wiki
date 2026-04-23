@@ -44,6 +44,17 @@ The renaming of fields and methods has also impacted the contract naming. There 
 | Free instance invariant | - | `java.lang.Object::<inv_free>` | `java.lang.Object::$inv_free` |
 | Free static invariant | - | `java.lang.Object::<$inv_free>` | ```java.lang.Object::$staticInv_free``` |
 
+## Parametric Sort, Predicates, and Functions
+
+KeY 3.0 supports parametric sorts, datatypes, predicates, and functions. This replaces the previous solution of sort depending function with a more general approach. As a consequence, the syntax for functions like `cast`, `select`, and `instance` has changed. The table below lists some of the examples in the old and new syntax.
+
+| Kind | KeY 2.x Syntax | KeY 3.0 Syntax |
+|------|----------------|----------------|
+| Select | `boolean::select(h, o, f)` | `select<[boolean]>(h, o, f)` |
+| Instance of | `T::instance(o)` | `instance<[T]>(o)` |
+| Cast | `int::cast(t)` | `cast<[int]>(t)` |
+
+In general, wherever you had a function containing a `T::`, replace it with a generic parameter `<[T]>`.
 
 ## Saved proofs
 
@@ -51,7 +62,7 @@ Saved proofs contain every rule application together with the instantiation of t
 
 ```diff
 - (rule "allLeft" (formula "22") (inst "t=int::select(heap, IntOpt::final(null, IntOpt::$NONE), IntOpt::$value)"))
-+ (rule "allLeft" (formula "22") (inst "t=int::select(heap, IntOpt::final(null, IntOpt::#NONE), IntOpt::#value)"))
++ (rule "allLeft" (formula "22") (inst "t=select<[int]>(heap, IntOpt::final(null, IntOpt::#NONE), IntOpt::#value)"))
 ```
 
 A good try is `s/::$/::#/g`.
