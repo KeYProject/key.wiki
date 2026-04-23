@@ -20,7 +20,7 @@ The renaming of fields and methods has also impacted the contract naming. There 
   }
 ```
 
-2. Contract names for user declared methods have no longer a leading $ sign as that symbol is now reserved for synthetic entities like invariants:
+2. Contract names for user declared methods have no longer a leading `$` sign as that symbol is now reserved for synthetic entities like invariants:
 
 ```diff
  \proofObligation {
@@ -31,7 +31,7 @@ The renaming of fields and methods has also impacted the contract naming. There 
 ```
 
 
-**Suggestion:** Try to add a dollar `$` as a prefix to the field or method names. 
+**Suggestion:** Try to add `$` as a prefix to synthetic field names, while removing the angle brackerts. In case of method names, remove the leading `$` sign.
 
 ## Naming of fields
 
