@@ -13,7 +13,7 @@ The renaming of fields and methods has also impacted the contract naming. There 
 ```diff
  \proofObligation {
 -       "contract": "simple_evoting.Server[java.lang.Object::<inv>()].JML accessible clause.0",
-+       "contract": "simple_evoting.Server[java.lang.Object::<$inv>()].JML accessible clause.0",
++       "contract": "simple_evoting.Server[java.lang.Object::$inv()].JML accessible clause.0",
         "class": "de.uka.ilkd.key.proof.init.DependencyContractPO",
   }
 ```
