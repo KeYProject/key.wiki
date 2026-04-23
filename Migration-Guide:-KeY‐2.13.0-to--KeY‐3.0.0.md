@@ -10,6 +10,8 @@ java.lang.IllegalStateException: Contract not found: BinarySearch[BinarySearch::
 
 The renaming of fields and methods has also impacted the contract naming. There are two main patterns:
 
+1. Synthetic variables, like `<created>` or `<inv>`, have been renamed. They start now with a dollar sign `$` and do not use the angle brackets. This prepares the use of polymorphic sorts, and generics within JavaDL. 
+
 ```diff
  \proofObligation {
 -       "contract": "simple_evoting.Server[java.lang.Object::<inv>()].JML accessible clause.0",
@@ -18,7 +20,7 @@ The renaming of fields and methods has also impacted the contract naming. There 
   }
 ```
 
-Synthetic variables, like `<created>` or `<inv>`, have been renamed. They start now with a dollar sign `$` and do not use the angle brackets. This prepares the use of polymorphic sorts, and generics within JavaDL. 
+2. Contract names for user declared methods have no longer a leading $ sign as that symbol is now reserved for synthetic entities like invariants:
 
 ```diff
  \proofObligation {
@@ -28,7 +30,6 @@ Synthetic variables, like `<created>` or `<inv>`, have been renamed. They start 
   }
 ```
 
-**TODO** 
 
 **Suggestion:** Try to add a dollar `$` as a prefix to the field or method names. 
 
