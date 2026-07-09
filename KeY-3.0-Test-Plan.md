@@ -8,13 +8,13 @@ To be executed with shadowJar.
 | Task | OS | Responsible | Done (revision SHA) |
 |------|----|-------------|---------------------|
 | Install over existing 2.12 installation | Linux | @PiIsRational |  |
-| " | Windows |  |  |
+| " | Windows | @WolframPfeifer |  |
 | " | MacOS | @Robert-Brune | |
 | Fresh installation | Linux | @PiIsRational |  |
-| " | Windows |  |  |
+| " | Windows | @WolframPfeifer |  |
 | " | MacOS | @Robert-Brune |  |
 | Book tutorials (Chps 15/16) | Linux | @PiIsRational |  |
-| " | Windows |  |  |
+| " | Windows | @WolframPfeifer |  |
 | " | MacOS | @Robert-Brune |  |
 | Paycard case study + Example Chooser | any |  |  |
 | Run all tests | any |  |  |
@@ -27,7 +27,7 @@ To be executed with shadowJar.
 
 * [ ] create and execute tests for records
 * [ ] create and execute tests for textblockliterals
-* [ ] check licenses
+* [ ] check licences
 * [ ] exchange logo and update copyright date in "About KeY"
 * From KeY 2.12 test plan: The paycard case study fails (?)
   * `result_getCause = self.getCause()@java.lang.Throwable;` cannot be executed symbolically. (getCause PO)
