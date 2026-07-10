@@ -18,8 +18,8 @@ To be executed with shadowJar.
 | " | MacOS | @Robert-Brune |  |
 | FM Tutorial | any | @Drodt |  |
 | Broad Release Tests | github | @unp1 |  |
-| Stress testing the UI | Linux | @Drodt |  |
-| " | Windows |  |  |
+| Stress testing the UI | Linux | @Drodt,@flo2702 |  |
+| " | Windows | @WolframPfeifer |  |
 | " | MacOS | @unp1 |  |
 
 
