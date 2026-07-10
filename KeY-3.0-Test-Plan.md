@@ -29,12 +29,6 @@ To be executed with shadowJar.
 * [ ] create and execute tests for textblockliterals
 * [ ] check licences
 * [ ] exchange logo and update copyright date in "About KeY"
-* From KeY 2.12 test plan: The paycard case study fails (?)
-  * `result_getCause = self.getCause()@java.lang.Throwable;` cannot be executed symbolically. (getCause PO)
-  * similar for getMessage
-  * `LogFile.getMaximumRecord` does not close automatically
-  * This is the same behaviour as 2.10, hence no regression.
-  * paycard study will be superseded by new tutorial anyway
 
 # Release steps
 
