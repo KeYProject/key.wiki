@@ -16,9 +16,9 @@ To be executed with shadowJar.
 | Book tutorials (Chps 15/16) | Linux | @PiIsRational |  |
 | " | Windows | @WolframPfeifer |  |
 | " | MacOS | @Robert-Brune |  |
-| Paycard case study + Example Chooser | any |  |  |
+| FM Tutorial | any | @Drodt |  |
 | Broad Release Tests | github | @unp1 |  |
-| Stress testing the UI | Linux |  |  |
+| Stress testing the UI | Linux | @Drodt |  |
 | " | Windows |  |  |
 | " | MacOS | @unp1 |  |
 
