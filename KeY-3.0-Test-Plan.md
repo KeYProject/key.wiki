@@ -1,5 +1,5 @@
 * Planned release date: 17.07.
-* Feature freeze: 10.07.
+* Feature freeze: ~~10.07.~~ **extended to end of Monday, July 13**
 
 # Test plan
 
