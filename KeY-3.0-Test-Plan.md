@@ -25,8 +25,8 @@ To be executed with shadowJar.
 
 # TODO
 
-* [ ] create and execute tests for records
-* [ ] create and execute tests for textblockliterals
+* [x] create and execute tests for records
+* [x] create and execute tests for textblockliterals
 * [ ] check licences
 * [ ] exchange logo and update copyright date in "About KeY"
 
