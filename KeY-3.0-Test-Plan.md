@@ -17,7 +17,7 @@ To be executed with shadowJar.
 | " | Windows | @WolframPfeifer |  |
 | " | MacOS | @Robert-Brune |  |
 | Paycard case study + Example Chooser | any |  |  |
-| Run all tests | any | @unp1 (I can do that, but shouldn't the CI take care of this?) |  |
+| Broad Release Tests | github | @unp1 |  |
 | Stress testing the UI | Linux |  |  |
 | " | Windows |  |  |
 | " | MacOS | @unp1 |  |
