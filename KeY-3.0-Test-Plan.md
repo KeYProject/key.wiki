@@ -17,10 +17,10 @@ To be executed with shadowJar.
 | " | Windows | @WolframPfeifer |  |
 | " | MacOS | @Robert-Brune |  |
 | Paycard case study + Example Chooser | any |  |  |
-| Run all tests | any |  |  |
+| Run all tests | any | @unp1 |  |
 | Stress testing the UI | Linux |  |  |
 | " | Windows |  |  |
-| " | MacOS |  |  |
+| " | MacOS | @unp1 |  |
 
 
 # TODO
