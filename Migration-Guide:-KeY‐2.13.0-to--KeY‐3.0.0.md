@@ -69,8 +69,8 @@ A good try is `s/::$/::#/g`.
 
 ## More restricted JML
 
-With the new Java parser framework, we implemented new JML parsing strategy with stricter JML annotation placement requirements.
-A major problem of JML parsing is the assigning of JML entities to the appropiate Java AST nodes. Old framework misued comments for tracking JML annotations. In the new framework, we decided for a more robust approach which led to some restrictions. 
+With the new Java parser framework, we implemented a new JML parsing strategy with stricter JML annotation placement requirements.
+A major problem of JML parsing is the assigning of JML entities to the appropiate Java AST nodes. Old framework misued comments for tracking JML annotations. In the new framework, we decided for a more robust approach which led to some restrictions.
 
 First of all, JML annotations are a known token type in our Java Parser. This means, that `/*@ ... */` is not a comment anymore. It is recognized as a `JML_DOC` token. Such tokens are expected on certain positions:
 
@@ -86,12 +86,12 @@ Following differences can be observed:
 
 ### Modifiers
 
-The following used notation is not allowed anymore: 
+The following previously allowed notation is not allowed anymore: 
 
 ```java
    public void /*@ helper */ m() { ... }
 ```
-Note, that `helper` a modifier, and should be written in the list of modifiers. Correct is:
+Now, modifiers such as `helper`, `pure`, etc. need to be written before the return type:
 
 ```java
    public /*@ helper */ void m() { ... }
