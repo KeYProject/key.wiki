@@ -35,9 +35,9 @@ To be executed with shadowJar.
 
 # Release steps
 
-* Create release notes
-* Create GitHub release
-* Update Download page at key-project.org
-* Write blog post
-* KeY-all mailing list
-* update version number at main branch, activate Java 21
+* Create release notes (AW)
+* Create GitHub release (RB 2.12.4)
+* Update Download page at key-project.org (WP)
+* Write blog post (WP)
+* KeY-all mailing list (AW)
+* update version number at main branch, activate Java 21 (done)
