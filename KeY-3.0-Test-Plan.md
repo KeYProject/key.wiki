@@ -31,7 +31,7 @@ To be executed with shadowJar.
 * [x] create and execute tests for records
 * [x] create and execute tests for textblockliterals
 * [ ] check licences (AW)
-* [ ] exchange logo and update copyright date in "About KeY"
+* [ ] exchange logo and update copyright date in "About KeY" (WP)
 
 # Release steps
 
