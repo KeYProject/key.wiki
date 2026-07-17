@@ -9,16 +9,16 @@ To be executed with shadowJar.
 |------|----|-------------|---------------------|
 | Install over existing 2.12 installation | Linux | @PiIsRational |  |
 | " | Windows | @WolframPfeifer |  |
-| " | MacOS | @Robert-Brune | |
+| " | MacOS | @Robert-Brune | 56541d |
 | Fresh installation | Linux | @PiIsRational |  |
 | " | Windows | @WolframPfeifer |  |
-| " | MacOS | @Robert-Brune |  |
+| " | MacOS | @Robert-Brune | 56541d |
 | Book tutorial (Chp 15) | Linux | @PiIsRational | [f7695ce](https://github.com/KeYProject/key/commit/f7695ce5993bf5c0d970c31e5d316fedced3d3f2) |
 | " | Windows | @WolframPfeifer |  |
-| " | MacOS | @Robert-Brune |  |
+| " | MacOS | @Robert-Brune | 56541d |
 | Book tutorial (Chp 16) | Linux | @PiIsRational |  |
 | " | Windows | @WolframPfeifer |  |
-| " | MacOS | @Robert-Brune |  |
+| " | MacOS | @Robert-Brune | 56541d |
 | FM Tutorial | any | @Drodt |  |
 | Broad Release Tests | github | @unp1 |  |
 | Stress testing the UI | Linux | @Drodt,@flo2702 |  |
