@@ -13,7 +13,10 @@ To be executed with shadowJar.
 | Fresh installation | Linux | @PiIsRational |  |
 | " | Windows | @WolframPfeifer |  |
 | " | MacOS | @Robert-Brune |  |
-| Book tutorials (Chps 15/16) | Linux | @PiIsRational |  |
+| Book tutorial (Chp 15) | Linux | @PiIsRational | [f7695ce](https://github.com/KeYProject/key/commit/f7695ce5993bf5c0d970c31e5d316fedced3d3f2) |
+| " | Windows | @WolframPfeifer |  |
+| " | MacOS | @Robert-Brune |  |
+| Book tutorial (Chp 16) | Linux | @PiIsRational |  |
 | " | Windows | @WolframPfeifer |  |
 | " | MacOS | @Robert-Brune |  |
 | FM Tutorial | any | @Drodt |  |
