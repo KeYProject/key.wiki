@@ -23,7 +23,7 @@ To be executed with shadowJar.
 | Broad Release Tests | github | @unp1 |  |
 | Stress testing the UI | Linux | @Drodt,@flo2702 |  |
 | " | Windows | @WolframPfeifer |  |
-| " | MacOS | @unp1 | @unp1, f7695ce, 459732f, 56541d4 |
+| " | MacOS | @unp1 | f7695ce, 459732f, 56541d4 |
 
 
 # TODO
