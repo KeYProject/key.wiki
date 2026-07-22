@@ -14,15 +14,15 @@ To be executed with shadowJar.
 | " | Windows | @WolframPfeifer | [4f04a40](4f04a40c65fabbf14855b269af3c3f5d79a69776) |
 | " | MacOS | @Robert-Brune | [56541d4](https://github.com/KeYProject/key/commit/56541d4aa22207940e2eea72b0e98257ced99a26) |
 | Book tutorial (Chp 15) | Linux | @PiIsRational | [f7695ce](https://github.com/KeYProject/key/commit/f7695ce5993bf5c0d970c31e5d316fedced3d3f2) |
-| " | Windows | @WolframPfeifer |  |
+| " | Windows | @WolframPfeifer | [4f04a40](4f04a40c65fabbf14855b269af3c3f5d79a69776) |
 | " | MacOS | @Robert-Brune | [56541d4](https://github.com/KeYProject/key/commit/56541d4aa22207940e2eea72b0e98257ced99a26) |
 | Book tutorial (Chp 16) | Linux | @PiIsRational |  |
-| " | Windows | @WolframPfeifer |  |
+| " | Windows | @WolframPfeifer | [4f04a40](4f04a40c65fabbf14855b269af3c3f5d79a69776) |
 | " | MacOS | @Robert-Brune | [56541d4](https://github.com/KeYProject/key/commit/56541d4aa22207940e2eea72b0e98257ced99a26) |
 | FM Tutorial | any | @Drodt | [4f04a40](https://github.com/KeYProject/key/pull/3925/changes/4f04a40c65fabbf14855b269af3c3f5d79a69776) |
 | Broad Release Tests | github | @unp1 |  |
 | Stress testing the UI | Linux | @Drodt,@flo2702 | @Drodt: [4f04a40](https://github.com/KeYProject/key/pull/3925/changes/4f04a40c65fabbf14855b269af3c3f5d79a69776) |
-| " | Windows | @WolframPfeifer |  |
+| " | Windows | @WolframPfeifer | [4f04a40](4f04a40c65fabbf14855b269af3c3f5d79a69776) |
 | " | MacOS | @unp1 | f7695ce, 459732f, 56541d4 |
 
 
