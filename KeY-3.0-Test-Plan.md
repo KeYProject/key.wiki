@@ -30,14 +30,15 @@ To be executed with shadowJar.
 
 * [x] create and execute tests for records
 * [x] create and execute tests for textblockliterals
-* [ ] check licences (AW)
+* [x] check/regenerate licences for external libraries (AW)
 * [x] exchange logo and update copyright date in "About KeY" (WP)
 
 # Release steps
 
 * [ ] Create release notes (AW)
+* [ ] Create GitHub release (AW 3.0)
 * [ ] Create GitHub release (RB 2.12.4)
 * [ ] Update Download page at key-project.org (WP)
 * [ ] Write blog post (WP)
 * [ ] KeY-all mailing list (AW)
-* [ ] update version number at main branch, activate Java 21 (done)
+* [x] update version number at main branch
